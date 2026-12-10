@@ -16,7 +16,8 @@
     !function (f, b, e, v, n, t, s) {
       if (f.fbq) return; n = f.fbq = function () { n.callMethod ? n.callMethod.apply(n, arguments) : n.queue.push(arguments); };
       if (!f._fbq) f._fbq = n; n.push = n; n.loaded = !0; n.version = "2.0"; n.queue = [];
-      t = b.createElement(e); t.async = !0; t.src = v; s = b.getElementsByTagName(e)[0]; s.parentNode.insertBefore(t, s);
+      var carrega = function () { t = b.createElement(e); t.async = !0; t.src = v; s = b.getElementsByTagName(e)[0]; s.parentNode.insertBefore(t, s); }; /* carrega depois que a página aparece: eventos ficam na fila */
+      if (b.readyState === "complete") setTimeout(carrega, 0); else f.addEventListener("load", function () { setTimeout(carrega, 0); });
     }(window, document, "script", "https://connect.facebook.net/en_US/fbevents.js");
     window.fbq.disablePushState = true; /* abrir prévia muda o endereço: não contar como PageView novo */
     window.fbq("set", "autoConfig", false, PIXEL_ID); /* sem cliques automáticos: usamos os nossos eventos */
