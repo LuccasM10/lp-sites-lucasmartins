@@ -1,0 +1,257 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Jabuticaba Clínica Veterinária · Pampulha, Belo Horizonte</title>
+<meta name="description" content="Consultas, vacinas e exames para cães e gatos na Pampulha, com hora marcada.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#2e6e4f">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='16' fill='%232e6e4f'/%3E%3Ccircle cx='16' cy='18' r='8' fill='%23231a22'/%3E%3Cpath d='M16 10c2-4 6-4 7-3' stroke='%23f2b632' stroke-width='2' fill='none'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700&family=Nunito+Sans:opsz,wght@6..12,400;6..12,600;6..12,800&display=swap" rel="stylesheet">
+<style>
+:root { --creme: #fff8ec; --verde: #2e6e4f; --verde2: #e3efe6; --amarelo: #f2b632; --coral: #e8664a; --ink: #1e2b24; --muted: #55635b; --fruta: #231a22; --round: "Baloo 2", system-ui, sans-serif; --sans: "Nunito Sans", system-ui, sans-serif; }
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+body { margin: 0; background: var(--creme); color: var(--ink); font: 400 17px/1.6 var(--sans); -webkit-font-smoothing: antialiased; -webkit-tap-highlight-color: transparent; padding-bottom: 90px; }
+h1, h2, h3 { font-family: var(--round); font-weight: 700; margin: 0; line-height: 1.05; text-wrap: balance; }
+p { margin: 0; } ul, ol { margin: 0; padding: 0; list-style: none; }
+a { color: inherit; } button { font: inherit; color: inherit; }
+:focus-visible { outline: 3px solid var(--amarelo); outline-offset: 2px; }
+.w { max-width: 1080px; margin: 0 auto; padding-inline: 20px; }
+.btn { display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-height: 54px; padding: 14px 26px; border-radius: 18px; border: 0; background: var(--verde); color: #fff; font-weight: 800; font-size: 17px; text-decoration: none; cursor: pointer; box-shadow: 0 5px 0 #1f4d37; transition: transform .15s, box-shadow .15s; }
+.btn:active { transform: translateY(4px); box-shadow: 0 1px 0 #1f4d37; }
+.btn--amarelo { background: var(--amarelo); color: var(--ink); box-shadow: 0 5px 0 #c58f1c; }
+.btn--amarelo:active { box-shadow: 0 1px 0 #c58f1c; }
+.btn--leve { background: #fff; color: var(--verde); box-shadow: 0 5px 0 #d8cdb7; }
+@media (hover: hover) { .btn:hover { transform: translateY(-2px); } }
+
+.urg { display: flex; align-items: center; justify-content: center; gap: 10px; width: 100%; min-height: 48px; padding: 10px 16px; border: 0; background: var(--coral); color: #fff; font-weight: 800; font-size: 15px; cursor: pointer; text-align: center; }
+.urg i { width: 10px; height: 10px; border-radius: 50%; background: #fff; flex: none; animation: pulsa 1.6s infinite; }
+@keyframes pulsa { 50% { opacity: .3; } }
+@media (prefers-reduced-motion: reduce) { .urg i { animation: none; } }
+
+.nav { display: flex; align-items: center; justify-content: space-between; height: 72px; }
+.logo { display: flex; align-items: center; gap: 10px; text-decoration: none; }
+.logo svg { width: 40px; height: 40px; }
+.logo b { font-family: var(--round); font-size: 24px; line-height: 1; display: block; color: var(--verde); }
+.logo small { font-size: 12px; color: var(--muted); font-weight: 600; }
+
+.hero { padding-block: 16px 56px; }
+.hero__card { background: var(--verde); color: #fff; border-radius: 32px; padding: 32px 22px 0; overflow: hidden; }
+.hero h1 { font-size: clamp(40px, 7vw, 72px); }
+.hero h1 span { color: var(--amarelo); }
+.hero .lead { margin-top: 16px; font-size: 18px; color: #d9eadf; max-width: 520px; }
+.hero .acoes { display: flex; flex-wrap: wrap; gap: 14px; margin-top: 26px; }
+.bichos { display: block; width: 100%; max-width: 440px; height: auto; margin: 28px auto 0; }
+
+.sec { padding-block: 64px; }
+.sec h2 { font-size: clamp(34px, 5vw, 52px); color: var(--verde); }
+.sec .sub { margin-top: 10px; color: var(--muted); max-width: 540px; }
+
+.serv { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-top: 28px; }
+.serv li { background: #fff; border-radius: 22px; padding: 20px 16px; display: grid; gap: 8px; align-content: start; box-shadow: 0 2px 0 #eadfc9; }
+.serv .ic { width: 48px; height: 48px; border-radius: 16px; display: grid; place-items: center; background: var(--verde2); }
+.serv .ic svg { width: 28px; height: 28px; fill: none; stroke: var(--verde); stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+.serv h3 { font-size: 21px; margin-top: 4px; }
+.serv p { font-size: 14px; color: var(--muted); }
+.serv button { justify-self: start; background: none; border: 0; padding: 8px 0; min-height: 44px; color: var(--verde); font-weight: 800; font-size: 15px; cursor: pointer; text-decoration: underline; text-underline-offset: 3px; }
+
+.leve { background: var(--amarelo); border-radius: 32px; padding: 32px 22px; }
+.leve h2 { color: var(--ink); }
+.check { margin-top: 20px; display: grid; gap: 10px; }
+.check label { display: flex; align-items: center; gap: 14px; min-height: 56px; padding: 12px 16px; border-radius: 16px; background: rgba(255,255,255,.65); font-weight: 600; cursor: pointer; }
+.check input { appearance: none; -webkit-appearance: none; flex: none; width: 26px; height: 26px; border-radius: 8px; border: 2px solid var(--ink); background: #fff; display: grid; place-items: center; margin: 0; cursor: pointer; }
+.check input:checked { background: var(--verde); border-color: var(--verde); }
+.check input:checked::after { content: ""; width: 7px; height: 12px; border: solid #fff; border-width: 0 3px 3px 0; transform: rotate(45deg) translate(-1px, -1px); }
+.check input:checked + span { text-decoration: line-through; opacity: .6; }
+
+.gatos { display: grid; gap: 18px; align-items: center; background: var(--fruta); color: #fff; border-radius: 32px; padding: 32px 22px; }
+.gatos h2 { color: #fff; font-size: clamp(30px, 4.4vw, 44px); }
+.gatos p { color: #d8cdd6; margin-top: 10px; }
+.gatos svg { width: 120px; height: auto; }
+
+.hor { display: grid; gap: 12px; margin-top: 24px; }
+.hor div { display: flex; justify-content: space-between; gap: 12px; padding: 16px 18px; background: #fff; border-radius: 16px; font-weight: 600; }
+.hor span:last-child { color: var(--verde); font-weight: 800; }
+
+.faq { margin-top: 24px; display: grid; gap: 10px; }
+.faq details { background: #fff; border-radius: 18px; padding: 0 18px; }
+.faq summary { list-style: none; cursor: pointer; min-height: 60px; padding: 16px 30px 16px 0; position: relative; font-weight: 800; }
+.faq summary::-webkit-details-marker { display: none; }
+.faq summary::after { content: "+"; position: absolute; right: 0; top: 10px; font-family: var(--round); font-size: 28px; color: var(--verde); }
+.faq details[open] summary::after { content: "–"; }
+.faq p { padding-bottom: 18px; color: var(--muted); }
+
+.rodape { padding-block: 40px 28px; text-align: center; color: var(--muted); font-size: 14px; }
+.rodape p + p { margin-top: 6px; }
+.rodape a { text-decoration: underline; text-underline-offset: 3px; }
+.lp { background: var(--verde); color: #fff; text-align: center; padding: 30px 20px 38px; }
+.lp p { font-family: var(--round); font-size: 22px; margin-bottom: 14px; }
+
+.fixo { position: fixed; left: 0; right: 0; bottom: 0; z-index: 20; padding: 12px 16px calc(14px + env(safe-area-inset-bottom)); background: rgba(255,248,236,.95); backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px); }
+.fixo .btn { width: 100%; }
+
+.zap { border: 0; padding: 0; width: 100%; max-width: 440px; margin: auto auto 0; border-radius: 28px 28px 0 0; background: var(--creme); color: var(--ink); }
+.zap::backdrop { background: rgba(30,43,36,.6); }
+.zap__in { padding: 24px 20px calc(22px + env(safe-area-inset-bottom)); display: grid; gap: 16px; }
+.zap__t { font-family: var(--round); font-size: 26px; color: var(--verde); line-height: 1.1; }
+.zap__chat { background: #efeae2; border-radius: 18px; padding: 18px 14px; }
+.zap__msg { margin-left: auto; max-width: 88%; background: #d9fdd3; color: #111b21; padding: 10px 12px; border-radius: 10px 0 10px 10px; font-size: 15px; line-height: 1.45; box-shadow: 0 1px 1px rgba(0,0,0,.12); }
+.zap .btn { width: 100%; }
+@media (min-width: 760px) {
+  body { padding-bottom: 0; }
+  .fixo { display: none; }
+  .hero__card { display: grid; grid-template-columns: 1.1fr .9fr; gap: 24px; align-items: end; padding: 56px 48px 0; }
+  .hero__card > div { padding-bottom: 56px; }
+  .serv { grid-template-columns: repeat(3, 1fr); gap: 16px; }
+  .duas { display: grid; grid-template-columns: 1.2fr .8fr; gap: 20px; }
+  .leve, .gatos { padding: 44px; }
+  .zap { margin: auto; border-radius: 28px; }
+}
+</style>
+</head>
+<body>
+<button class="urg" type="button" data-zap="urgencia"><i aria-hidden="true"></i>Urgência? Toque aqui e fale com a clínica agora</button>
+<header class="w nav">
+  <a class="logo" href="#topo" aria-label="Jabuticaba Clínica Veterinária">
+    <svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="22" r="14" fill="#231a22"/><circle cx="15" cy="17" r="4" fill="#fff" opacity=".22"/><path d="M20 8c2-5 8-6 11-4-2 3-6 5-11 4z" fill="#2e6e4f"/></svg>
+    <span><b>Jabuticaba</b><small>clínica veterinária</small></span>
+  </a>
+</header>
+
+<main id="topo">
+  <section class="w hero">
+    <div class="hero__card">
+      <div>
+        <h1>Cuidado de perto para <span>quem é da família.</span></h1>
+        <p class="lead">Consultas, vacinas e exames para cães e gatos na Pampulha, com hora marcada e atendimento sem pressa.</p>
+        <div class="acoes">
+          <button class="btn btn--amarelo" type="button" data-zap="Consulta">Agendar consulta</button>
+          <a class="btn btn--leve" href="#servicos">Ver serviços</a>
+        </div>
+      </div>
+      <svg class="bichos" viewBox="0 0 440 300" aria-hidden="true">
+        <ellipse cx="220" cy="300" rx="220" ry="70" fill="#f2b632"/>
+        <!-- cachorro -->
+        <g transform="translate(70 70)">
+          <path d="M20 40c-16 10-22 50-10 70 12-6 20-30 22-52z" fill="#8a5a3b"/>
+          <path d="M150 40c16 10 22 50 10 70-12-6-20-30-22-52z" fill="#8a5a3b"/>
+          <rect x="22" y="22" width="126" height="150" rx="60" fill="#c98a5e"/>
+          <ellipse cx="85" cy="128" rx="44" ry="36" fill="#f3d9bf"/>
+          <circle cx="60" cy="88" r="8" fill="#231a22"/><circle cx="110" cy="88" r="8" fill="#231a22"/>
+          <circle cx="63" cy="85" r="2.5" fill="#fff"/><circle cx="113" cy="85" r="2.5" fill="#fff"/>
+          <ellipse cx="85" cy="112" rx="14" ry="10" fill="#231a22"/>
+          <path d="M85 122v10M72 136c6 6 20 6 26 0" stroke="#231a22" stroke-width="3" fill="none" stroke-linecap="round"/>
+          <path d="M80 140c0 12 10 12 10 0" fill="#e8664a"/>
+        </g>
+        <!-- gato -->
+        <g transform="translate(250 110)">
+          <path d="M14 40L8 0l36 22zM126 40l6-40-36 22z" fill="#55635b"/>
+          <path d="M18 34L14 12l18 12zM122 34l4-22-18 12z" fill="#e3a5a0"/>
+          <rect x="10" y="20" width="120" height="120" rx="56" fill="#6f7d75"/>
+          <ellipse cx="70" cy="104" rx="34" ry="24" fill="#e8ece9"/>
+          <ellipse cx="46" cy="76" rx="8" ry="10" fill="#f2b632"/><ellipse cx="94" cy="76" rx="8" ry="10" fill="#f2b632"/>
+          <rect x="44" y="68" width="4" height="16" rx="2" fill="#231a22"/><rect x="92" y="68" width="4" height="16" rx="2" fill="#231a22"/>
+          <path d="M64 96h12l-6 7z" fill="#e3a5a0"/>
+          <path d="M70 103c-4 6-10 6-14 3M70 103c4 6 10 6 14 3M24 96l-22-4M24 104l-22 4M116 96l22-4M116 104l22 4" stroke="#231a22" stroke-width="2" fill="none" stroke-linecap="round"/>
+        </g>
+      </svg>
+    </div>
+  </section>
+
+  <section class="w sec" id="servicos" aria-labelledby="serv-h">
+    <h2 id="serv-h">O que a gente faz</h2>
+    <p class="sub">Toque em um serviço e a mensagem para agendar já vai pronta.</p>
+    <ul class="serv">
+      <li><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3v6a6 6 0 0 0 12 0V3M12 15v3a3 3 0 0 0 6 0v-1"/><circle cx="18" cy="15" r="2"/></svg></span><h3>Consulta</h3><p>Clínica geral para cães e gatos, com tempo para tirar dúvidas.</p><button type="button" data-zap="Consulta">Agendar</button></li>
+      <li><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18 2l4 4M20 4l-9 9M9 7l8 8M6 10l8 8-3 3-8-8zM3 21l3-3"/></svg></span><h3>Vacinas</h3><p>Calendário completo, com lembrete da próxima dose.</p><button type="button" data-zap="Vacina">Agendar</button></li>
+      <li><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 3h6M10 3v6l-5 9a2 2 0 0 0 2 3h10a2 2 0 0 0 2-3l-5-9V3M7 15h10"/></svg></span><h3>Exames</h3><p>Coleta na clínica e resultado explicado em linguagem simples.</p><button type="button" data-zap="Exames">Agendar</button></li>
+      <li><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12a8 8 0 1 0 16 0 8 8 0 0 0-16 0zM12 8v4l3 2"/></svg></span><h3>Retorno</h3><p>Acompanhamento depois da consulta, sem precisar explicar tudo de novo.</p><button type="button" data-zap="Retorno">Agendar</button></li>
+      <li><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 11c0 5.6-7 10-7 10z"/></svg></span><h3>Castração</h3><p>Avaliação antes, cirurgia agendada e orientação para a recuperação.</p><button type="button" data-zap="Castração">Agendar</button></li>
+      <li><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="5" width="14" height="14" rx="3"/><path d="M9 9h6v6H9zM9 2v3M15 2v3M9 19v3M15 19v3M2 9h3M2 15h3M19 9h3M19 15h3"/></svg></span><h3>Microchip</h3><p>Identificação rápida e cadastro feito na hora.</p><button type="button" data-zap="Microchip">Agendar</button></li>
+    </ul>
+  </section>
+
+  <section class="w duas" aria-label="Primeira consulta">
+    <div class="leve">
+      <h2>Primeira consulta? Leve:</h2>
+      <div class="check">
+        <label><input type="checkbox"><span>Carteira de vacinação</span></label>
+        <label><input type="checkbox"><span>Exames anteriores, se tiver</span></label>
+        <label><input type="checkbox"><span>Nome dos remédios que ele toma</span></label>
+        <label><input type="checkbox"><span>O pet na guia ou na caixa de transporte</span></label>
+      </div>
+    </div>
+    <div class="gatos">
+      <svg viewBox="0 0 120 90" aria-hidden="true"><path d="M20 40L14 6l30 20zM100 40l6-34-30 20z" fill="#f2b632"/><rect x="16" y="20" width="88" height="70" rx="35" fill="#f2b632"/><ellipse cx="44" cy="56" rx="6" ry="8" fill="#231a22"/><ellipse cx="76" cy="56" rx="6" ry="8" fill="#231a22"/></svg>
+      <div>
+        <h2>Gato tem horário próprio.</h2>
+        <p>Atendemos gatos em horários separados, sem latido na sala de espera.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="w sec" aria-labelledby="hor-h">
+    <h2 id="hor-h">Horários</h2>
+    <div class="hor">
+      <div><span>Segunda a sexta</span><span>8h às 20h</span></div>
+      <div><span>Sábado</span><span>8h às 14h</span></div>
+      <div><span>Onde</span><span>Pampulha, BH</span></div>
+    </div>
+  </section>
+
+  <section class="w sec" aria-labelledby="faq-h" style="padding-top:0">
+    <h2 id="faq-h">Dúvidas dos tutores</h2>
+    <div class="faq">
+      <details><summary>Vocês atendem emergência?</summary><p>Em horário de funcionamento, sim. Toque no botão de urgência no topo da página e fale direto com a clínica.</p></details>
+      <details><summary>Atendem outros animais além de cães e gatos?</summary><p>No momento, atendemos somente cães e gatos.</p></details>
+      <details><summary>Preciso levar o pet em jejum?</summary><p>Só para alguns exames e cirurgias. Quando for o caso, a gente avisa no agendamento.</p></details>
+      <details><summary>Quais são as formas de pagamento?</summary><p>Pix, débito e crédito.</p></details>
+    </div>
+  </section>
+</main>
+
+<footer class="rodape w">
+  <p>Jabuticaba Clínica Veterinária · Pampulha, Belo Horizonte</p>
+  <p>Desenvolvido por <a href="https://www.instagram.com/eu_luccasmartins/" target="_blank" rel="noopener">@eu_luccasmartins</a></p>
+</footer>
+<div class="lp">
+  <p>Gostou desta página?</p>
+  <a class="btn btn--amarelo" href="../../#oferta" target="_top" data-lp>Quero uma página assim para o meu negócio</a>
+</div>
+
+<div class="fixo"><button class="btn" type="button" data-zap="Consulta">Agendar consulta</button></div>
+
+<dialog class="zap" id="zap" aria-labelledby="zap-t">
+  <div class="zap__in">
+    <p class="zap__t" id="zap-t">Mensagem pronta para o WhatsApp</p>
+    <div class="zap__chat"><p class="zap__msg"></p></div>
+    <a class="btn btn--amarelo" href="../../#oferta" target="_top" data-lp>Quero uma página assim para o meu negócio</a>
+    <button class="btn btn--leve" type="button" data-fechar>Voltar</button>
+  </div>
+</dialog>
+
+<script>
+(function () {
+  var SLUG = "veterinaria";
+  var dlg = document.getElementById("zap"), msg = dlg.querySelector(".zap__msg");
+  document.querySelectorAll("[data-zap]").forEach(function (b) {
+    b.addEventListener("click", function () {
+      var s = b.getAttribute("data-zap");
+      msg.textContent = s === "urgencia"
+        ? "Olá! É uma urgência. Meu pet precisa de atendimento agora. Vocês podem atender?"
+        : "Olá! Vi o site da Jabuticaba e quero agendar: " + s + ". Qual o próximo horário?";
+      if (dlg.showModal) dlg.showModal();
+    });
+  });
+  dlg.addEventListener("click", function (e) { if (e.target === dlg || e.target.hasAttribute("data-fechar")) dlg.close(); });
+  document.querySelectorAll("[data-lp]").forEach(function (a) {
+    a.addEventListener("click", function (e) { if (window.parent !== window) { e.preventDefault(); window.parent.postMessage({ tipo: "lm-cta", previa: SLUG }, "*"); } });
+  });
+})();
+</script>
+</body>
+</html>
