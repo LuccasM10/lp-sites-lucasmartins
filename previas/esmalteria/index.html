@@ -1,0 +1,267 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Ponta Fina Esmalteria · Savassi, Belo Horizonte</title>
+<meta name="description" content="Esmaltação em gel, alongamento e spa dos pés com hora marcada na Savassi.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#fbf3ef">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23b3263e'/%3E%3Cpath d='M12 9h8v4h-8zM10 13h12v12a2 2 0 0 1-2 2h-8a2 2 0 0 1-2-2z' fill='%23fbf3ef'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;1,9..144,400&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root { --bg: #fbf3ef; --ink: #2a1a1f; --muted: #6e5559; --cereja: #b3263e; --rosa: #f2c9cf; --nude: #ecd5c6; --linha: #e6d3cc; --serif: "Fraunces", Georgia, serif; --sans: "DM Sans", system-ui, sans-serif; }
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+body { margin: 0; background: var(--bg); color: var(--ink); font: 400 17px/1.6 var(--sans); -webkit-font-smoothing: antialiased; -webkit-tap-highlight-color: transparent; padding-bottom: 92px; }
+h1, h2, h3 { font-family: var(--serif); font-weight: 400; margin: 0; line-height: 1.08; letter-spacing: -.01em; text-wrap: balance; }
+p { margin: 0; } ul, ol { margin: 0; padding: 0; list-style: none; }
+a { color: inherit; } button { font: inherit; color: inherit; }
+:focus-visible { outline: 2px solid var(--cereja); outline-offset: 3px; }
+.w { max-width: 1080px; margin: 0 auto; padding: 0 22px; }
+.btn { display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-height: 52px; padding: 14px 26px; border-radius: 999px; border: 0; background: var(--cereja); color: #fff; font-weight: 700; font-size: 16px; text-decoration: none; cursor: pointer; transition: transform .2s, background-color .2s; }
+.btn:active { transform: scale(.97); }
+.btn--claro { background: transparent; color: var(--ink); box-shadow: inset 0 0 0 1.5px var(--ink); }
+@media (hover: hover) { .btn:hover { background: #9a1f34; } .btn--claro:hover { background: var(--ink); color: var(--bg); } }
+
+.nav { display: flex; align-items: center; justify-content: space-between; height: 68px; }
+.logo { font-family: var(--serif); font-style: italic; font-size: 26px; text-decoration: none; }
+.logo small { font-family: var(--sans); font-style: normal; font-size: 11px; letter-spacing: .22em; text-transform: uppercase; color: var(--muted); margin-left: 6px; }
+.nav .btn { min-height: 44px; padding: 10px 18px; font-size: 15px; }
+
+.hero { padding-block: 24px 48px; }
+.hero__onde { font-size: 13px; letter-spacing: .2em; text-transform: uppercase; color: var(--cereja); font-weight: 700; }
+.hero h1 { font-size: clamp(42px, 7vw, 76px); margin-top: 14px; }
+.hero h1 em { color: var(--cereja); }
+.hero p.lead { margin-top: 18px; font-size: 18px; color: var(--muted); max-width: 520px; }
+.hero .acoes { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 26px; }
+.prateleira { margin-top: 36px; border-radius: 200px 200px 24px 24px; background: var(--rosa); padding: 40px 20px 0; overflow: hidden; }
+.prateleira svg { display: block; width: 100%; height: auto; }
+
+.faixa { border-block: 1px solid var(--linha); padding: 16px 0; }
+.faixa ul { display: flex; flex-wrap: wrap; justify-content: center; gap: 6px 22px; font-size: 14px; font-weight: 500; color: var(--muted); }
+.faixa li::before { content: "✦"; color: var(--cereja); margin-right: 8px; font-size: 11px; }
+
+.sec { padding-block: 72px; }
+.sec h2 { font-size: clamp(34px, 5vw, 52px); }
+.sec .sub { margin-top: 12px; color: var(--muted); max-width: 540px; }
+
+.cartela { display: grid; grid-template-columns: repeat(4, 1fr); gap: 18px 10px; margin-top: 32px; }
+.cor { display: grid; justify-items: center; gap: 8px; background: none; border: 0; padding: 4px; cursor: pointer; font-size: 13px; font-weight: 500; color: var(--muted); border-radius: 12px; }
+.cor span { width: 44px; height: 62px; border-radius: 22px 22px 18px 18px; background: var(--c); box-shadow: inset -6px -8px 0 rgba(0,0,0,.08), inset 5px 6px 0 rgba(255,255,255,.25), 0 6px 14px -6px rgba(42,26,31,.5); transition: transform .2s; }
+.cor[aria-pressed="true"] { color: var(--ink); font-weight: 700; }
+.cor[aria-pressed="true"] span { transform: translateY(-4px); outline: 2px solid var(--ink); outline-offset: 4px; }
+.escolha { margin-top: 28px; padding: 18px 20px; border-radius: 18px; background: #fff; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 14px; }
+.escolha strong { font-family: var(--serif); font-size: 22px; font-weight: 400; }
+
+.servicos { margin-top: 28px; border-top: 1px solid var(--ink); }
+.servicos li { display: grid; grid-template-columns: 1fr auto; gap: 4px 16px; padding: 18px 0; border-bottom: 1px solid var(--linha); }
+.servicos h3 { font-size: 22px; }
+.servicos p { grid-column: 1; font-size: 15px; color: var(--muted); }
+.servicos .preco { grid-row: 1 / span 2; grid-column: 2; text-align: right; font-weight: 700; font-size: 17px; }
+.servicos .preco small { display: block; font-size: 11px; font-weight: 500; letter-spacing: .12em; text-transform: uppercase; color: var(--muted); }
+
+.arte { background: var(--ink); color: var(--bg); }
+.arte .sub { color: #cdb7b9; }
+.unhas { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; margin-top: 32px; }
+.unhas svg { width: 100%; height: auto; border-radius: 14px; display: block; }
+
+.passos { display: grid; gap: 14px; margin-top: 32px; counter-reset: p; }
+.passos li { counter-increment: p; padding: 22px; border-radius: 20px; background: #fff; }
+.passos li::before { content: counter(p, decimal-leading-zero); font-family: var(--serif); font-style: italic; font-size: 30px; color: var(--cereja); }
+.passos h3 { font-size: 22px; margin-top: 6px; }
+.passos p { margin-top: 6px; color: var(--muted); font-size: 15px; }
+
+.faq details { border-bottom: 1px solid var(--linha); }
+.faq summary { list-style: none; cursor: pointer; min-height: 60px; padding: 16px 32px 16px 0; position: relative; font-weight: 700; }
+.faq summary::-webkit-details-marker { display: none; }
+.faq summary::after { content: "+"; position: absolute; right: 4px; top: 12px; font-family: var(--serif); font-size: 26px; color: var(--cereja); }
+.faq details[open] summary::after { content: "–"; }
+.faq p { padding-bottom: 18px; color: var(--muted); }
+.faq { margin-top: 24px; border-top: 1px solid var(--ink); }
+
+.visita { background: var(--rosa); border-radius: 28px; padding: 32px 24px; display: grid; gap: 18px; }
+.visita h2 { font-size: 34px; }
+.visita dl { margin: 0; display: grid; gap: 10px; }
+.visita dt { font-size: 12px; letter-spacing: .18em; text-transform: uppercase; font-weight: 700; color: var(--cereja); }
+.visita dd { margin: 0 0 6px; font-size: 18px; }
+
+.rodape { padding-block: 40px 24px; text-align: center; font-size: 14px; color: var(--muted); }
+.rodape .logo { display: inline-block; margin-bottom: 8px; }
+.rodape a { text-decoration: underline; text-underline-offset: 3px; }
+.lp { background: var(--ink); color: var(--bg); text-align: center; padding: 28px 22px 36px; }
+.lp p { font-size: 15px; color: #cdb7b9; margin-bottom: 14px; }
+.lp .btn { background: var(--bg); color: var(--ink); }
+
+.fixo { position: fixed; left: 0; right: 0; bottom: 0; z-index: 20; padding: 12px 16px calc(12px + env(safe-area-inset-bottom)); background: linear-gradient(transparent, rgba(251,243,239,.96) 30%); }
+.fixo .btn { width: 100%; box-shadow: 0 12px 28px -12px rgba(179,38,62,.7); }
+
+.zap { border: 0; padding: 0; width: 100%; max-width: 440px; margin: auto auto 0; border-radius: 24px 24px 0 0; background: var(--bg); color: var(--ink); }
+.zap::backdrop { background: rgba(42,26,31,.55); }
+.zap__in { padding: 22px 20px calc(20px + env(safe-area-inset-bottom)); display: grid; gap: 14px; }
+.zap__t { font-family: var(--serif); font-size: 24px; }
+.zap__chat { background: #efeae2; border-radius: 16px; padding: 18px 14px; }
+.zap__msg { margin-left: auto; max-width: 88%; background: #d9fdd3; color: #111b21; padding: 10px 12px; border-radius: 10px 0 10px 10px; font-size: 15px; line-height: 1.45; white-space: pre-line; box-shadow: 0 1px 1px rgba(0,0,0,.12); }
+.zap .btn { width: 100%; }
+@media (min-width: 760px) {
+  body { padding-bottom: 0; }
+  .fixo { display: none; }
+  .hero__grid { display: grid; grid-template-columns: 1.1fr .9fr; gap: 48px; align-items: end; }
+  .prateleira { margin-top: 0; }
+  .cartela { grid-template-columns: repeat(8, 1fr); }
+  .passos { grid-template-columns: repeat(3, 1fr); }
+  .unhas { gap: 16px; }
+  .visita { grid-template-columns: 1fr 1fr; padding: 48px; }
+  .zap { margin: auto; border-radius: 24px; }
+}
+</style>
+</head>
+<body>
+<header class="w nav">
+  <a class="logo" href="#topo">Ponta Fina<small>esmalteria</small></a>
+  <button class="btn" type="button" data-zap>Agendar</button>
+</header>
+
+<main id="topo">
+  <section class="w hero">
+    <div class="hero__grid">
+      <div>
+        <p class="hero__onde">Savassi · Belo Horizonte</p>
+        <h1>Unhas feitas com calma, <em>do jeito que você imaginou.</em></h1>
+        <p class="lead">Esmaltação em gel, alongamento e spa dos pés com hora marcada. Você escolhe a cor, a gente cuida do resto.</p>
+        <div class="acoes">
+          <button class="btn" type="button" data-zap>Agendar meu horário</button>
+          <a class="btn btn--claro" href="#cores">Ver a cartela</a>
+        </div>
+      </div>
+      <div class="prateleira" aria-hidden="true">
+        <svg viewBox="0 0 400 240">
+          <g transform="translate(18 40)"><rect x="18" y="0" width="26" height="46" rx="5" fill="#2a1a1f"/><rect x="0" y="44" width="62" height="96" rx="20" fill="#b3263e"/><rect x="10" y="58" width="12" height="62" rx="6" fill="#fff" opacity=".28"/></g>
+          <g transform="translate(92 56)"><rect x="18" y="0" width="26" height="40" rx="5" fill="#2a1a1f"/><rect x="0" y="38" width="62" height="86" rx="20" fill="#e3b9a4"/><rect x="10" y="52" width="12" height="54" rx="6" fill="#fff" opacity=".35"/></g>
+          <g transform="translate(166 30)"><rect x="18" y="0" width="26" height="52" rx="5" fill="#2a1a1f"/><rect x="0" y="50" width="62" height="100" rx="20" fill="#6b1b2a"/><rect x="10" y="64" width="12" height="64" rx="6" fill="#fff" opacity=".22"/></g>
+          <g transform="translate(240 50)"><rect x="18" y="0" width="26" height="44" rx="5" fill="#2a1a1f"/><rect x="0" y="42" width="62" height="88" rx="20" fill="#ef8a73"/><rect x="10" y="56" width="12" height="56" rx="6" fill="#fff" opacity=".3"/></g>
+          <g transform="translate(314 62)"><rect x="18" y="0" width="26" height="38" rx="5" fill="#2a1a1f"/><rect x="0" y="36" width="62" height="80" rx="20" fill="#f7efe9"/><rect x="10" y="50" width="12" height="50" rx="6" fill="#fff" opacity=".6"/></g>
+          <rect x="0" y="178" width="400" height="62" fill="#e7b3bb"/>
+          <rect x="0" y="178" width="400" height="6" fill="#d99aa4"/>
+        </svg>
+      </div>
+    </div>
+  </section>
+
+  <div class="faixa"><ul class="w"><li>Hora marcada</li><li>Material esterilizado</li><li>Atendimento sem pressa</li></ul></div>
+
+  <section class="sec w" id="cores" aria-labelledby="cores-h">
+    <h2 id="cores-h">Escolha a sua cor antes de chegar.</h2>
+    <p class="sub">Toque em uma cor da cartela e ela já vai junto no seu pedido de horário.</p>
+    <div class="cartela" role="group" aria-label="Cartela de cores">
+      <button class="cor" type="button" aria-pressed="false" style="--c:#b3263e"><span></span>Cereja</button>
+      <button class="cor" type="button" aria-pressed="false" style="--c:#e3b9a4"><span></span>Nude rosé</button>
+      <button class="cor" type="button" aria-pressed="false" style="--c:#6b1b2a"><span></span>Vinho</button>
+      <button class="cor" type="button" aria-pressed="false" style="--c:#ef8a73"><span></span>Coral</button>
+      <button class="cor" type="button" aria-pressed="false" style="--c:#a8693f"><span></span>Caramelo</button>
+      <button class="cor" type="button" aria-pressed="false" style="--c:#1f4e55"><span></span>Petróleo</button>
+      <button class="cor" type="button" aria-pressed="false" style="--c:#6f7347"><span></span>Oliva</button>
+      <button class="cor" type="button" aria-pressed="false" style="--c:#f7efe9"><span></span>Gelo</button>
+    </div>
+    <div class="escolha"><p>Sua cor: <strong id="cor-nome">escolha acima</strong></p><button class="btn" type="button" data-zap>Agendar com essa cor</button></div>
+  </section>
+
+  <section class="sec w" id="servicos" aria-labelledby="serv-h" style="padding-top:0">
+    <h2 id="serv-h">Serviços</h2>
+    <ul class="servicos">
+      <li><h3>Esmaltação em gel</h3><p>Brilho que dura, sem descascar no dia seguinte. 1h.</p><span class="preco">R$ 90<small>exemplo</small></span></li>
+      <li><h3>Alongamento em fibra</h3><p>Formato e tamanho que você escolher. 2h30.</p><span class="preco">R$ 180<small>exemplo</small></span></li>
+      <li><h3>Manutenção do alongamento</h3><p>A cada 20 a 25 dias. 1h30.</p><span class="preco">R$ 120<small>exemplo</small></span></li>
+      <li><h3>Mão e pé tradicional</h3><p>Cutilagem cuidadosa e esmalte comum. 1h20.</p><span class="preco">R$ 70<small>exemplo</small></span></li>
+      <li><h3>Spa dos pés</h3><p>Esfoliação, hidratação e massagem. 50 min.</p><span class="preco">R$ 85<small>exemplo</small></span></li>
+    </ul>
+  </section>
+
+  <section class="sec arte" aria-labelledby="arte-h">
+    <div class="w">
+      <h2 id="arte-h">Nail art em cada detalhe.</h2>
+      <p class="sub">Francesinha, degradê, linhas finas ou o desenho que você trouxer de referência.</p>
+      <div class="unhas" aria-hidden="true">
+        <svg viewBox="0 0 120 160"><rect width="120" height="160" fill="#3a2a2f"/><path d="M30 150V70a30 30 0 0 1 60 0v80z" fill="#f7efe9"/><path d="M30 92a30 30 0 0 1 60 0v-22a30 30 0 0 0-60 0z" fill="#b3263e"/></svg>
+        <svg viewBox="0 0 120 160"><rect width="120" height="160" fill="#3a2a2f"/><defs><linearGradient id="dg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ef8a73"/><stop offset="1" stop-color="#f2c9cf"/></linearGradient></defs><path d="M30 150V70a30 30 0 0 1 60 0v80z" fill="url(#dg)"/></svg>
+        <svg viewBox="0 0 120 160"><rect width="120" height="160" fill="#3a2a2f"/><path d="M30 150V70a30 30 0 0 1 60 0v80z" fill="#e3b9a4"/><path d="M42 140c10-30 26-50 38-80M52 145c8-20 18-34 30-50" stroke="#2a1a1f" stroke-width="2" fill="none" stroke-linecap="round"/><circle cx="74" cy="70" r="4" fill="#b3263e"/></svg>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec w" aria-labelledby="como-h">
+    <h2 id="como-h">Como agendar</h2>
+    <ol class="passos">
+      <li><h3>Escolha o serviço</h3><p>E a cor, se já souber. Se não souber, a gente te ajuda na hora.</p></li>
+      <li><h3>Chame no WhatsApp</h3><p>A mensagem já vai pronta. É só tocar em enviar.</p></li>
+      <li><h3>Confirme o horário</h3><p>Você recebe a confirmação e um lembrete no dia anterior.</p></li>
+    </ol>
+  </section>
+
+  <section class="sec w" aria-labelledby="faq-h" style="padding-top:0">
+    <h2 id="faq-h">Dúvidas</h2>
+    <div class="faq">
+      <details><summary>Quanto tempo dura a esmaltação em gel?</summary><p>Em média de 15 a 21 dias. Depende do crescimento da unha e dos cuidados no dia a dia.</p></details>
+      <details><summary>Preciso chegar com a unha sem esmalte?</summary><p>Não precisa. A remoção está inclusa no atendimento.</p></details>
+      <details><summary>Atende sem hora marcada?</summary><p>Só com horário agendado. Assim ninguém espera e o atendimento sai sem pressa.</p></details>
+      <details><summary>Quais formas de pagamento?</summary><p>Pix, débito e crédito.</p></details>
+    </div>
+  </section>
+
+  <section class="w" aria-labelledby="visita-h" style="padding-bottom:56px">
+    <div class="visita">
+      <h2 id="visita-h">Venha nos visitar.</h2>
+      <dl>
+        <dt>Onde</dt><dd>Savassi, Belo Horizonte</dd>
+        <dt>Quando</dt><dd>Terça a sábado, das 9h às 19h</dd>
+      </dl>
+    </div>
+  </section>
+</main>
+
+<footer class="rodape w">
+  <a class="logo" href="#topo">Ponta Fina</a>
+  <p>Desenvolvido por <a href="https://www.instagram.com/eu_luccasmartins/" target="_blank" rel="noopener">@eu_luccasmartins</a></p>
+</footer>
+<div class="lp">
+  <p>Gostou desta página?</p>
+  <a class="btn" href="../../#oferta" target="_top" data-lp>Quero uma página assim para o meu negócio</a>
+</div>
+
+<div class="fixo"><button class="btn" type="button" data-zap>Agendar pelo WhatsApp</button></div>
+
+<dialog class="zap" id="zap" aria-labelledby="zap-t">
+  <div class="zap__in">
+    <p class="zap__t" id="zap-t">Mensagem pronta para o WhatsApp</p>
+    <div class="zap__chat"><p class="zap__msg"></p></div>
+    <a class="btn" href="../../#oferta" target="_top" data-lp>Quero uma página assim para o meu negócio</a>
+    <button class="btn btn--claro" type="button" data-fechar>Voltar</button>
+  </div>
+</dialog>
+
+<script>
+(function () {
+  var SLUG = "esmalteria", cor = "";
+  var dlg = document.getElementById("zap"), msg = dlg.querySelector(".zap__msg");
+  function mensagem() { return "Olá! Vi o site e quero agendar um horário" + (cor ? " com a cor " + cor : "") + ". Qual o próximo horário livre?"; }
+  document.querySelectorAll("[data-zap]").forEach(function (b) {
+    b.addEventListener("click", function () { msg.textContent = mensagem(); if (dlg.showModal) dlg.showModal(); });
+  });
+  dlg.addEventListener("click", function (e) { if (e.target === dlg || e.target.hasAttribute("data-fechar")) dlg.close(); });
+  document.querySelectorAll(".cor").forEach(function (b) {
+    b.addEventListener("click", function () {
+      document.querySelectorAll(".cor").forEach(function (o) { o.setAttribute("aria-pressed", "false"); });
+      b.setAttribute("aria-pressed", "true");
+      cor = b.textContent.trim();
+      document.getElementById("cor-nome").textContent = cor;
+    });
+  });
+  document.querySelectorAll("[data-lp]").forEach(function (a) {
+    a.addEventListener("click", function (e) { if (window.parent !== window) { e.preventDefault(); window.parent.postMessage({ tipo: "lm-cta", previa: SLUG }, "*"); } });
+  });
+})();
+</script>
+</body>
+</html>
