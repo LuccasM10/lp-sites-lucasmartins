@@ -1,0 +1,289 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Ondina Semijoias · Pedido pelo WhatsApp</title>
+<meta name="description" content="Semijoias delicadas para o dia a dia. Monte a sua sacola e envie o pedido pelo WhatsApp. Envio para todo o Brasil.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#fbf8f3">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='16' fill='%232a2220'/%3E%3Ccircle cx='16' cy='16' r='8' fill='none' stroke='%23d2a85e' stroke-width='3'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400;0,6..96,500;1,6..96,400&family=Karla:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root { --bg: #fbf8f3; --ink: #2a2220; --muted: #6d625c; --ouro: #b0843d; --ouro2: #d2a85e; --blush: #f1e4d8; --linha: #e7ddd2; --serif: "Bodoni Moda", Georgia, serif; --sans: "Karla", system-ui, sans-serif; }
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+body { margin: 0; background: var(--bg); color: var(--ink); font: 400 16px/1.6 var(--sans); -webkit-font-smoothing: antialiased; -webkit-tap-highlight-color: transparent; padding-bottom: 88px; }
+h1, h2, h3 { font-family: var(--serif); font-weight: 400; margin: 0; line-height: 1.08; text-wrap: balance; }
+p { margin: 0; } ul, ol { margin: 0; padding: 0; list-style: none; }
+a { color: inherit; } button { font: inherit; color: inherit; }
+:focus-visible { outline: 2px solid var(--ouro); outline-offset: 3px; }
+.w { max-width: 1120px; margin: 0 auto; padding-inline: 20px; }
+.btn { display: inline-flex; align-items: center; justify-content: center; gap: 10px; min-height: 52px; padding: 14px 26px; border: 0; background: var(--ink); color: var(--bg); font-weight: 700; font-size: 14px; letter-spacing: .14em; text-transform: uppercase; text-decoration: none; cursor: pointer; transition: background-color .2s, transform .15s; }
+.btn:active { transform: scale(.97); }
+.btn--linha { background: transparent; color: var(--ink); box-shadow: inset 0 0 0 1px var(--ink); }
+@media (hover: hover) { .btn:hover { background: var(--ouro); } .btn--linha:hover { background: var(--ink); color: var(--bg); } }
+
+.aviso { background: var(--ink); color: var(--blush); text-align: center; font-size: 11px; letter-spacing: .12em; text-transform: uppercase; padding: 10px 16px; }
+.nav { display: flex; align-items: center; justify-content: space-between; height: 72px; border-bottom: 1px solid var(--linha); }
+.logo { font-family: var(--serif); font-style: italic; font-size: 30px; text-decoration: none; line-height: 1; }
+.logo small { display: block; font-family: var(--sans); font-style: normal; font-size: 10px; letter-spacing: .36em; text-transform: uppercase; color: var(--muted); margin-top: 4px; }
+.sacola-btn { position: relative; display: grid; place-items: center; width: 48px; height: 48px; border: 0; background: none; cursor: pointer; }
+.sacola-btn svg { width: 26px; height: 26px; fill: none; stroke: var(--ink); stroke-width: 1.5; }
+.sacola-btn b { position: absolute; top: 4px; right: 2px; min-width: 20px; height: 20px; border-radius: 10px; background: var(--ouro); color: #fff; font-size: 12px; display: grid; place-items: center; padding: 0 5px; }
+
+.hero { display: grid; gap: 28px; padding-block: 32px 56px; }
+.hero__arte { background: var(--blush); aspect-ratio: 1 / 1; display: grid; place-items: center; border-radius: 50% 50% 0 0; overflow: hidden; }
+.hero__arte svg { width: 78%; height: auto; }
+.hero .rot { font-size: 12px; letter-spacing: .28em; text-transform: uppercase; color: var(--ouro); font-weight: 700; }
+.hero h1 { font-size: clamp(42px, 7vw, 78px); margin-top: 14px; }
+.hero h1 i { color: var(--ouro); }
+.hero .lead { margin-top: 18px; color: var(--muted); font-size: 18px; max-width: 460px; }
+.hero .btn { margin-top: 26px; }
+
+.sec { padding-block: 64px; }
+.sec h2 { font-size: clamp(34px, 5vw, 54px); }
+.sec .sub { margin-top: 10px; color: var(--muted); }
+.filtros { display: flex; gap: 8px; overflow-x: auto; margin: 24px -20px 0; padding: 0 20px 6px; scrollbar-width: none; }
+.filtros::-webkit-scrollbar { display: none; }
+.filtros button { flex: none; min-height: 44px; padding: 8px 18px; border-radius: 999px; border: 1px solid var(--linha); background: #fff; cursor: pointer; font-weight: 500; }
+.filtros button[aria-pressed="true"] { background: var(--ink); color: var(--bg); border-color: var(--ink); }
+.grade { display: grid; grid-template-columns: 1fr 1fr; gap: 26px 12px; margin-top: 24px; }
+.prod[hidden] { display: none; }
+.prod__img { aspect-ratio: 4 / 5; background: var(--blush); display: grid; place-items: center; }
+.prod__img svg { width: 64%; height: auto; transition: transform .4s; }
+@media (hover: hover) { .prod:hover .prod__img svg { transform: scale(1.04); } }
+.prod h3 { font-size: 19px; margin-top: 12px; }
+.prod .preco { margin-top: 4px; font-weight: 700; }
+.prod .preco small { font-weight: 500; font-size: 11px; letter-spacing: .12em; text-transform: uppercase; color: var(--muted); margin-left: 6px; }
+.prod button { margin-top: 10px; width: 100%; min-height: 44px; border: 1px solid var(--ink); background: transparent; font-weight: 700; font-size: 12px; letter-spacing: .12em; text-transform: uppercase; cursor: pointer; transition: background-color .2s, color .2s; }
+.prod button.ok { background: var(--ink); color: var(--bg); }
+
+.kit { background: var(--ink); color: var(--bg); }
+.kit__in { display: grid; gap: 20px; align-items: center; }
+.kit h2 { font-size: clamp(34px, 5vw, 50px); }
+.kit h2 i { color: var(--ouro2); }
+.kit p { color: #d9cdc4; }
+.kit .btn { background: var(--ouro2); color: var(--ink); justify-self: start; }
+
+.passos { display: grid; gap: 22px; margin-top: 28px; counter-reset: p; }
+.passos li { counter-increment: p; display: grid; grid-template-columns: 56px 1fr; gap: 12px; align-items: start; }
+.passos li::before { content: counter(p); font-family: var(--serif); font-style: italic; font-size: 44px; line-height: 1; color: var(--ouro); }
+.passos h3 { font-size: 22px; }
+.passos p { color: var(--muted); margin-top: 4px; }
+
+.cuidados { background: var(--blush); }
+.cuidados ul { margin-top: 24px; display: grid; gap: 1px; background: var(--linha); border: 1px solid var(--linha); }
+.cuidados li { background: var(--bg); padding: 18px; display: flex; gap: 14px; align-items: flex-start; }
+.cuidados li::before { content: "◇"; color: var(--ouro); font-size: 18px; line-height: 1.3; }
+
+.faq { margin-top: 24px; border-top: 1px solid var(--ink); }
+.faq details { border-bottom: 1px solid var(--linha); }
+.faq summary { list-style: none; cursor: pointer; min-height: 60px; padding: 18px 34px 18px 0; position: relative; font-weight: 700; }
+.faq summary::-webkit-details-marker { display: none; }
+.faq summary::after { content: "+"; position: absolute; right: 4px; top: 12px; font-family: var(--serif); font-size: 26px; color: var(--ouro); }
+.faq details[open] summary::after { content: "–"; }
+.faq p { padding-bottom: 18px; color: var(--muted); }
+
+.rodape { padding-block: 36px 26px; text-align: center; color: var(--muted); font-size: 14px; border-top: 1px solid var(--linha); }
+.rodape p + p { margin-top: 6px; }
+.rodape a { text-decoration: underline; text-underline-offset: 3px; }
+.lp { background: var(--ink); color: var(--bg); text-align: center; padding: 30px 20px 38px; }
+.lp p { font-family: var(--serif); font-style: italic; font-size: 22px; margin-bottom: 14px; }
+.lp .btn { background: var(--ouro2); color: var(--ink); }
+
+.fixo { position: fixed; left: 0; right: 0; bottom: 0; z-index: 20; padding: 12px 16px calc(12px + env(safe-area-inset-bottom)); background: rgba(251,248,243,.95); backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px); border-top: 1px solid var(--linha); }
+.fixo .btn { width: 100%; }
+
+.dlg { border: 0; padding: 0; width: 100%; max-width: 440px; margin: auto auto 0; background: var(--bg); color: var(--ink); max-height: 88dvh; }
+.dlg::backdrop { background: rgba(42,34,32,.55); }
+.dlg__in { padding: 22px 20px calc(20px + env(safe-area-inset-bottom)); display: grid; gap: 14px; }
+.dlg__t { font-family: var(--serif); font-size: 28px; }
+.dlg .btn { width: 100%; }
+.itens-sacola { display: grid; gap: 0; border-top: 1px solid var(--linha); }
+.itens-sacola li { display: flex; justify-content: space-between; gap: 12px; padding: 12px 0; border-bottom: 1px solid var(--linha); }
+.itens-sacola .vazio { color: var(--muted); justify-content: center; }
+.total { display: flex; justify-content: space-between; font-weight: 700; font-size: 18px; }
+.total small { font-weight: 500; font-size: 11px; letter-spacing: .12em; text-transform: uppercase; color: var(--muted); }
+.zap__chat { background: #efeae2; padding: 18px 14px; }
+.zap__msg { margin-left: auto; max-width: 88%; background: #d9fdd3; color: #111b21; padding: 10px 12px; border-radius: 10px 0 10px 10px; font-size: 15px; line-height: 1.45; white-space: pre-line; box-shadow: 0 1px 1px rgba(0,0,0,.12); }
+@media (min-width: 760px) {
+  body { padding-bottom: 0; }
+  .fixo { display: none; }
+  .hero { grid-template-columns: 1fr 1fr; align-items: center; gap: 56px; }
+  .hero__arte { order: 2; }
+  .grade { grid-template-columns: repeat(4, 1fr); gap: 36px 20px; }
+  .kit__in { grid-template-columns: 1.3fr .7fr; }
+  .passos { grid-template-columns: repeat(3, 1fr); }
+  .cuidados ul { grid-template-columns: 1fr 1fr; }
+  .dlg { margin: auto; }
+}
+</style>
+</head>
+<body>
+<p class="aviso">Envio para todo o Brasil · Pedido pelo WhatsApp</p>
+<header class="w nav">
+  <a class="logo" href="#topo">Ondina<small>semijoias</small></a>
+  <button class="sacola-btn" type="button" data-sacola aria-label="Abrir a sacola"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 8h14l-1 13H6zM9 8V6a3 3 0 0 1 6 0v2"/></svg><b class="conta">0</b></button>
+</header>
+
+<main id="topo">
+  <section class="w hero">
+    <div class="hero__arte" aria-hidden="true">
+      <svg viewBox="0 0 300 300">
+        <path d="M40 40c30 110 190 110 220 0" fill="none" stroke="#b0843d" stroke-width="2"/>
+        <path d="M150 122l12 16-12 22-12-22z" fill="#fff" stroke="#b0843d" stroke-width="2"/>
+        <circle cx="96" cy="210" r="36" fill="none" stroke="#d2a85e" stroke-width="9"/>
+        <circle cx="96" cy="210" r="36" fill="none" stroke="#fff" stroke-width="2" stroke-dasharray="20 200" opacity=".8"/>
+        <circle cx="206" cy="196" r="15" fill="#fffdf8" stroke="#e7ddd2"/>
+        <circle cx="201" cy="191" r="4" fill="#fff"/>
+        <path d="M206 181v-14" stroke="#b0843d" stroke-width="3" stroke-linecap="round"/>
+      </svg>
+    </div>
+    <div>
+      <p class="rot">Coleção da estação</p>
+      <h1>Semijoias delicadas para usar <i>todo dia.</i></h1>
+      <p class="lead">Banho de ouro e de ródio, peças leves e acabamento cuidadoso. Monte a sua sacola e envie o pedido pelo WhatsApp.</p>
+      <a class="btn" href="#vitrine">Ver a vitrine</a>
+    </div>
+  </section>
+
+  <section class="w sec" id="vitrine" aria-labelledby="vit-h" style="padding-top:0">
+    <h2 id="vit-h">Vitrine</h2>
+    <div class="filtros" role="group" aria-label="Filtrar por tipo">
+      <button type="button" aria-pressed="true" data-f="todos">Todos</button>
+      <button type="button" aria-pressed="false" data-f="brinco">Brincos</button>
+      <button type="button" aria-pressed="false" data-f="colar">Colares</button>
+      <button type="button" aria-pressed="false" data-f="anel">Anéis</button>
+      <button type="button" aria-pressed="false" data-f="pulseira">Pulseiras</button>
+    </div>
+    <ul class="grade">
+      <li class="prod" data-tipo="brinco"><div class="prod__img"><svg viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="30" fill="none" stroke="#d2a85e" stroke-width="6"/><path d="M28 30a30 30 0 0 1 14-9" stroke="#fff" stroke-width="2" fill="none"/></svg></div><h3>Argola Fina</h3><p class="preco">R$ 79<small>exemplo</small></p><button type="button" data-add="Argola Fina" data-preco="79">Adicionar à sacola</button></li>
+      <li class="prod" data-tipo="brinco"><div class="prod__img"><svg viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="26" r="6" fill="#d2a85e"/><path d="M50 36c12 16 16 26 16 34a16 16 0 0 1-32 0c0-8 4-18 16-34z" fill="#fff" stroke="#b0843d" stroke-width="2"/></svg></div><h3>Brinco Gota</h3><p class="preco">R$ 89<small>exemplo</small></p><button type="button" data-add="Brinco Gota" data-preco="89">Adicionar à sacola</button></li>
+      <li class="prod" data-tipo="colar"><div class="prod__img"><svg viewBox="0 0 100 100" aria-hidden="true"><path d="M16 14c6 44 62 44 68 0" fill="none" stroke="#b0843d" stroke-width="1.6"/><path d="M50 46l6 8-6 10-6-10z" fill="#fff" stroke="#b0843d" stroke-width="1.6"/></svg></div><h3>Colar Ponto de Luz</h3><p class="preco">R$ 119<small>exemplo</small></p><button type="button" data-add="Colar Ponto de Luz" data-preco="119">Adicionar à sacola</button></li>
+      <li class="prod" data-tipo="anel"><div class="prod__img"><svg viewBox="0 0 100 100" aria-hidden="true"><ellipse cx="50" cy="62" rx="24" ry="20" fill="none" stroke="#d2a85e" stroke-width="5"/><path d="M50 30l8 8-8 10-8-10z" fill="#fff" stroke="#b0843d" stroke-width="1.6"/></svg></div><h3>Anel Solitário</h3><p class="preco">R$ 99<small>exemplo</small></p><button type="button" data-add="Anel Solitário" data-preco="99">Adicionar à sacola</button></li>
+      <li class="prod" data-tipo="pulseira"><div class="prod__img"><svg viewBox="0 0 100 100" aria-hidden="true"><ellipse cx="50" cy="50" rx="34" ry="22" fill="none" stroke="#d2a85e" stroke-width="3"/><g fill="#fff" stroke="#b0843d" stroke-width="1"><circle cx="16" cy="50" r="3"/><circle cx="26" cy="35" r="3"/><circle cx="42" cy="28.5" r="3"/><circle cx="58" cy="28.5" r="3"/><circle cx="74" cy="35" r="3"/><circle cx="84" cy="50" r="3"/><circle cx="74" cy="65" r="3"/><circle cx="58" cy="71.5" r="3"/><circle cx="42" cy="71.5" r="3"/><circle cx="26" cy="65" r="3"/></g></svg></div><h3>Pulseira Riviera</h3><p class="preco">R$ 149<small>exemplo</small></p><button type="button" data-add="Pulseira Riviera" data-preco="149">Adicionar à sacola</button></li>
+      <li class="prod" data-tipo="brinco"><div class="prod__img"><svg viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="16" fill="#fffdf8" stroke="#e7ddd2" stroke-width="1.5"/><circle cx="45" cy="45" r="4" fill="#fff"/><path d="M50 34V22" stroke="#b0843d" stroke-width="3" stroke-linecap="round"/></svg></div><h3>Brinco Pérola</h3><p class="preco">R$ 69<small>exemplo</small></p><button type="button" data-add="Brinco Pérola" data-preco="69">Adicionar à sacola</button></li>
+      <li class="prod" data-tipo="colar"><div class="prod__img"><svg viewBox="0 0 100 100" aria-hidden="true"><g fill="none" stroke="#d2a85e" stroke-width="2.4"><ellipse cx="20" cy="22" rx="5" ry="3.5" transform="rotate(70 20 22)"/><ellipse cx="25" cy="34" rx="5" ry="3.5" transform="rotate(55 25 34)"/><ellipse cx="33" cy="45" rx="5" ry="3.5" transform="rotate(40 33 45)"/><ellipse cx="44" cy="52" rx="5" ry="3.5" transform="rotate(15 44 52)"/><ellipse cx="56" cy="52" rx="5" ry="3.5" transform="rotate(-15 56 52)"/><ellipse cx="67" cy="45" rx="5" ry="3.5" transform="rotate(-40 67 45)"/><ellipse cx="75" cy="34" rx="5" ry="3.5" transform="rotate(-55 75 34)"/><ellipse cx="80" cy="22" rx="5" ry="3.5" transform="rotate(-70 80 22)"/></g></svg></div><h3>Colar Elos</h3><p class="preco">R$ 139<small>exemplo</small></p><button type="button" data-add="Colar Elos" data-preco="139">Adicionar à sacola</button></li>
+      <li class="prod" data-tipo="anel"><div class="prod__img"><svg viewBox="0 0 100 100" aria-hidden="true"><g fill="none" stroke-width="3"><ellipse cx="50" cy="44" rx="24" ry="9" stroke="#d2a85e"/><ellipse cx="50" cy="54" rx="24" ry="9" stroke="#c9c9c9"/><ellipse cx="50" cy="64" rx="24" ry="9" stroke="#e2b6a0"/></g></svg></div><h3>Anel Trio</h3><p class="preco">R$ 109<small>exemplo</small></p><button type="button" data-add="Anel Trio" data-preco="109">Adicionar à sacola</button></li>
+    </ul>
+  </section>
+
+  <section class="sec kit" aria-labelledby="kit-h">
+    <div class="w kit__in">
+      <div>
+        <h2 id="kit-h">Vai dar de presente? <i>A gente embala.</i></h2>
+        <p style="margin-top:12px">Toda peça vai em caixinha. Para presente, é só avisar no pedido e mandar o cartão que quer junto.</p>
+      </div>
+      <button class="btn" type="button" data-presente>Pedir um presente</button>
+    </div>
+  </section>
+
+  <section class="w sec" aria-labelledby="como-h">
+    <h2 id="como-h">Como comprar</h2>
+    <ol class="passos">
+      <li><div><h3>Monte a sua sacola</h3><p>Escolha as peças na vitrine e toque em adicionar.</p></div></li>
+      <li><div><h3>Envie no WhatsApp</h3><p>O pedido vai pronto, com as peças e o total. A gente confirma o frete.</p></div></li>
+      <li><div><h3>Receba em casa</h3><p>Envio para todo o Brasil, com código de rastreio.</p></div></li>
+    </ol>
+  </section>
+
+  <section class="sec cuidados" aria-labelledby="cui-h">
+    <div class="w">
+      <h2 id="cui-h">Cuidados com a sua semijoia</h2>
+      <ul>
+        <li>Coloque a peça depois do perfume e do creme, nunca antes.</li>
+        <li>Tire para tomar banho, nadar e fazer exercício.</li>
+        <li>Guarde cada peça separada, de preferência na caixinha.</li>
+        <li>Limpe com flanela seca e macia depois de usar.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="w sec" aria-labelledby="faq-h">
+    <h2 id="faq-h">Dúvidas</h2>
+    <div class="faq">
+      <details><summary>Qual é o prazo de entrega?</summary><p>Depende da sua cidade. O prazo e o valor do frete são informados na conversa, antes de você pagar.</p></details>
+      <details><summary>Posso trocar?</summary><p>Pode. Você tem 7 dias depois de receber para pedir a troca ou a devolução.</p></details>
+      <details><summary>As peças dão alergia?</summary><p>As peças são antialérgicas. Se você tem sensibilidade, conte no pedido e a gente sugere as melhores opções para você.</p></details>
+      <details><summary>Quais formas de pagamento?</summary><p>Pix e cartão de crédito.</p></details>
+    </div>
+  </section>
+</main>
+
+<footer class="w rodape">
+  <p>Ondina Semijoias · Belo Horizonte, enviando para todo o Brasil</p>
+  <p>Desenvolvido por <a href="https://www.instagram.com/eu_luccasmartins/" target="_blank" rel="noopener">@eu_luccasmartins</a></p>
+</footer>
+<div class="lp">
+  <p>Gostou desta página?</p>
+  <a class="btn" href="../../#oferta" target="_top" data-lp>Quero uma página assim para o meu negócio</a>
+</div>
+
+<div class="fixo"><button class="btn" type="button" data-sacola>Ver sacola (<span class="conta">0</span>)</button></div>
+
+<dialog class="dlg" id="sacola" aria-labelledby="sac-t">
+  <div class="dlg__in">
+    <p class="dlg__t" id="sac-t">Sua sacola</p>
+    <ul class="itens-sacola"></ul>
+    <p class="total"><span>Total <small>valores de exemplo</small></span><span class="total__v">R$ 0</span></p>
+    <button class="btn" type="button" data-enviar>Enviar pedido no WhatsApp</button>
+    <button class="btn btn--linha" type="button" data-fechar>Continuar comprando</button>
+  </div>
+</dialog>
+<dialog class="dlg" id="zap" aria-labelledby="zap-t">
+  <div class="dlg__in">
+    <p class="dlg__t" id="zap-t">Mensagem pronta para o WhatsApp</p>
+    <div class="zap__chat"><p class="zap__msg"></p></div>
+    <a class="btn" href="../../#oferta" target="_top" data-lp>Quero uma página assim para o meu negócio</a>
+    <button class="btn btn--linha" type="button" data-fechar>Voltar</button>
+  </div>
+</dialog>
+
+<script>
+(function () {
+  var SLUG = "semijoias", sacola = [];
+  var dSac = document.getElementById("sacola"), dZap = document.getElementById("zap"), msg = dZap.querySelector(".zap__msg");
+  var lista = dSac.querySelector(".itens-sacola"), totalEl = dSac.querySelector(".total__v");
+  function brl(v) { return "R$ " + v.toLocaleString("pt-BR"); }
+  function total() { return sacola.reduce(function (s, i) { return s + i.preco; }, 0); }
+  function desenha() {
+    document.querySelectorAll(".conta").forEach(function (c) { c.textContent = sacola.length; });
+    lista.innerHTML = "";
+    if (!sacola.length) { var v = document.createElement("li"); v.className = "vazio"; v.textContent = "A sacola está vazia."; lista.appendChild(v); }
+    sacola.forEach(function (i) { var li = document.createElement("li"); li.innerHTML = "<span></span><b></b>"; li.firstChild.textContent = i.nome; li.lastChild.textContent = brl(i.preco); lista.appendChild(li); });
+    totalEl.textContent = brl(total());
+  }
+  function zap(t) { msg.textContent = t; if (dSac.open) dSac.close(); if (dZap.showModal) dZap.showModal(); }
+  document.querySelectorAll("[data-add]").forEach(function (b) {
+    b.addEventListener("click", function () {
+      sacola.push({ nome: b.getAttribute("data-add"), preco: +b.getAttribute("data-preco") });
+      b.classList.add("ok"); b.textContent = "Na sacola ✓";
+      setTimeout(function () { b.classList.remove("ok"); b.textContent = "Adicionar à sacola"; }, 1600);
+      desenha();
+    });
+  });
+  document.querySelectorAll("[data-sacola]").forEach(function (b) { b.addEventListener("click", function () { desenha(); if (dSac.showModal) dSac.showModal(); }); });
+  dSac.querySelector("[data-enviar]").addEventListener("click", function () {
+    if (!sacola.length) { zap("Olá! Vi o site da Ondina e quero ajuda para escolher uma semijoia."); return; }
+    zap("Olá! Quero fazer este pedido:\n" + sacola.map(function (i) { return "• " + i.nome + " (" + brl(i.preco) + ")"; }).join("\n") + "\nTotal: " + brl(total()) + "\nQual o valor do frete para o meu CEP?");
+  });
+  document.querySelector("[data-presente]").addEventListener("click", function () { zap("Olá! Quero montar um presente com semijoias da Ondina. Pode me ajudar a escolher?"); });
+  document.querySelectorAll("dialog").forEach(function (d) { d.addEventListener("click", function (e) { if (e.target === d || e.target.hasAttribute("data-fechar")) d.close(); }); });
+  document.querySelectorAll(".filtros button").forEach(function (b) {
+    b.addEventListener("click", function () {
+      var f = b.getAttribute("data-f");
+      document.querySelectorAll(".filtros button").forEach(function (o) { o.setAttribute("aria-pressed", o === b ? "true" : "false"); });
+      document.querySelectorAll(".prod").forEach(function (p) { p.hidden = f !== "todos" && p.getAttribute("data-tipo") !== f; });
+    });
+  });
+  document.querySelectorAll("[data-lp]").forEach(function (a) {
+    a.addEventListener("click", function (e) { if (window.parent !== window) { e.preventDefault(); window.parent.postMessage({ tipo: "lm-cta", previa: SLUG }, "*"); } });
+  });
+  desenha();
+})();
+</script>
+</body>
+</html>
