@@ -1,0 +1,271 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Grafite Estética Automotiva · Betim</title>
+<meta name="description" content="Polimento, vitrificação e higienização interna em Betim. Peça o orçamento com o modelo do seu carro.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#0c0d10">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%230c0d10'/%3E%3Cpath d='M6 20l4-7h12l4 7z' fill='%23ff6b1a'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root { --bg: #0c0d10; --sup: #15171c; --sup2: #1d2026; --lar: #ff6b1a; --aco: #9aa3ad; --br: #f4f5f7; --linha: rgba(244,245,247,.1); --cond: "Barlow Condensed", Impact, sans-serif; --sans: "Barlow", system-ui, sans-serif; }
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+body { margin: 0; background: var(--bg); color: var(--br); font: 400 17px/1.55 var(--sans); -webkit-font-smoothing: antialiased; -webkit-tap-highlight-color: transparent; padding-bottom: 90px; }
+h1, h2, h3 { font-family: var(--cond); font-weight: 800; text-transform: uppercase; margin: 0; line-height: .95; letter-spacing: .005em; }
+p { margin: 0; } ul, ol { margin: 0; padding: 0; list-style: none; }
+a { color: inherit; } button { font: inherit; color: inherit; }
+:focus-visible { outline: 2px solid var(--lar); outline-offset: 3px; }
+.w { max-width: 1140px; margin: 0 auto; padding-inline: 20px; }
+.btn { display: inline-flex; align-items: center; justify-content: center; gap: 10px; min-height: 54px; padding: 14px 24px; border: 0; border-radius: 4px; background: var(--lar); color: #140800; font-family: var(--cond); font-weight: 700; font-size: 20px; letter-spacing: .04em; text-transform: uppercase; text-decoration: none; cursor: pointer; clip-path: polygon(0 0, 100% 0, 100% calc(100% - 12px), calc(100% - 12px) 100%, 0 100%); transition: filter .2s, transform .15s; }
+.btn:active { transform: scale(.97); }
+.btn--sec { background: var(--sup2); color: var(--br); }
+@media (hover: hover) { .btn:hover { filter: brightness(1.12); } }
+.tag { display: inline-block; font-family: var(--cond); font-weight: 700; font-size: 14px; letter-spacing: .2em; text-transform: uppercase; color: var(--lar); }
+
+.nav { display: flex; align-items: center; justify-content: space-between; height: 68px; border-bottom: 1px solid var(--linha); }
+.logo { font-family: var(--cond); font-weight: 800; font-size: 28px; letter-spacing: .14em; text-decoration: none; line-height: 1; }
+.logo small { display: block; font-family: var(--sans); font-weight: 600; font-size: 10px; letter-spacing: .3em; color: var(--aco); margin-top: 2px; }
+.nav .btn { min-height: 44px; padding: 8px 16px; font-size: 17px; }
+
+.hero { padding-block: 40px 56px; position: relative; overflow: hidden; }
+.hero::before { content: ""; position: absolute; inset: 0; background: repeating-linear-gradient(115deg, transparent 0 46px, rgba(255,255,255,.025) 46px 48px); pointer-events: none; }
+.hero h1 { font-size: clamp(52px, 10vw, 112px); margin-top: 14px; position: relative; }
+.hero h1 span { color: var(--lar); }
+.hero .lead { margin-top: 18px; color: var(--aco); font-size: 18px; max-width: 520px; position: relative; }
+.carro { display: block; width: 100%; height: auto; margin-top: 28px; position: relative; }
+.hero .acoes { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 24px; position: relative; }
+
+.sec { padding-block: 64px; }
+.sec h2 { font-size: clamp(42px, 7vw, 72px); }
+.sec .sub { margin-top: 12px; color: var(--aco); max-width: 560px; }
+
+.tipos { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; margin-top: 24px; }
+.tipo { min-height: 72px; display: grid; justify-items: center; align-content: center; gap: 6px; border: 1px solid var(--linha); background: var(--sup); border-radius: 4px; cursor: pointer; font-family: var(--cond); font-weight: 700; font-size: 16px; letter-spacing: .06em; text-transform: uppercase; color: var(--aco); }
+.tipo svg { width: 44px; height: 20px; fill: currentColor; }
+.tipo[aria-pressed="true"] { border-color: var(--lar); color: var(--br); background: rgba(255,107,26,.12); }
+.tipo[aria-pressed="true"] svg { fill: var(--lar); }
+
+.pacotes { display: grid; gap: 14px; margin-top: 32px; }
+.pac { background: var(--sup); border: 1px solid var(--linha); border-radius: 6px; padding: 24px 20px; display: grid; gap: 14px; position: relative; }
+.pac--top { border-color: var(--lar); }
+.pac--top::before { content: "Mais pedido"; position: absolute; top: -12px; right: 16px; background: var(--lar); color: #140800; font-family: var(--cond); font-weight: 700; font-size: 13px; letter-spacing: .12em; text-transform: uppercase; padding: 3px 10px; border-radius: 2px; }
+.pac h3 { font-size: 32px; }
+.pac .preco { font-family: var(--cond); font-weight: 700; font-size: 36px; line-height: 1; }
+.pac .preco small { font-family: var(--sans); font-weight: 500; font-size: 13px; color: var(--aco); margin-left: 6px; letter-spacing: .06em; text-transform: uppercase; }
+.pac ul { display: grid; gap: 8px; font-size: 15px; color: #c9ced4; }
+.pac li { padding-left: 22px; position: relative; }
+.pac li::before { content: ""; position: absolute; left: 0; top: 9px; width: 10px; height: 2px; background: var(--lar); }
+.pac .btn { width: 100%; }
+
+.ad { margin-top: 32px; position: relative; aspect-ratio: 4 / 3; border-radius: 6px; overflow: hidden; user-select: none; -webkit-user-select: none; }
+.ad svg { position: absolute; inset: 0; width: 100%; height: 100%; display: block; }
+.ad .depois { clip-path: inset(0 0 0 var(--x, 50%)); }
+.ad .barra { position: absolute; top: 0; bottom: 0; left: var(--x, 50%); width: 3px; margin-left: -1.5px; background: var(--lar); pointer-events: none; }
+.ad .barra::after { content: "⟷"; position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 44px; height: 44px; border-radius: 50%; background: var(--lar); color: #140800; display: grid; place-items: center; font-size: 20px; font-weight: 700; }
+.ad input { position: absolute; inset: 0; width: 100%; height: 100%; opacity: 0; cursor: ew-resize; margin: 0; }
+.ad .rot { position: absolute; top: 12px; font-family: var(--cond); font-weight: 700; letter-spacing: .14em; text-transform: uppercase; font-size: 14px; background: rgba(12,13,16,.75); padding: 4px 10px; border-radius: 2px; pointer-events: none; }
+.ad .rot--a { left: 12px; } .ad .rot--d { right: 12px; color: var(--lar); }
+
+.proc { display: grid; gap: 0; margin-top: 32px; border-left: 2px solid var(--sup2); }
+.proc li { padding: 0 0 26px 24px; position: relative; }
+.proc li::before { content: ""; position: absolute; left: -7px; top: 6px; width: 12px; height: 12px; background: var(--lar); transform: rotate(45deg); }
+.proc h3 { font-size: 26px; }
+.proc p { color: var(--aco); margin-top: 6px; font-size: 15px; }
+
+.leva { background: var(--lar); color: #140800; padding-block: 40px; }
+.leva h2 { font-size: clamp(36px, 6vw, 60px); }
+.leva p { margin-top: 10px; font-weight: 500; max-width: 540px; }
+
+.faq { margin-top: 24px; border-top: 1px solid var(--linha); }
+.faq details { border-bottom: 1px solid var(--linha); }
+.faq summary { list-style: none; cursor: pointer; min-height: 60px; padding: 18px 34px 18px 0; position: relative; font-weight: 600; font-size: 18px; }
+.faq summary::-webkit-details-marker { display: none; }
+.faq summary::after { content: "+"; position: absolute; right: 4px; top: 12px; font-family: var(--cond); font-size: 30px; color: var(--lar); }
+.faq details[open] summary::after { content: "–"; }
+.faq p { padding-bottom: 18px; color: var(--aco); }
+
+.rodape { padding-block: 36px 26px; border-top: 1px solid var(--linha); color: var(--aco); font-size: 14px; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 10px; }
+.rodape a { text-decoration: underline; text-underline-offset: 3px; }
+.lp { background: var(--sup); text-align: center; padding: 30px 20px 38px; border-top: 1px solid var(--linha); }
+.lp p { font-family: var(--cond); font-weight: 700; font-size: 24px; text-transform: uppercase; letter-spacing: .04em; margin-bottom: 14px; }
+
+.fixo { position: fixed; left: 0; right: 0; bottom: 0; z-index: 20; padding: 12px 16px calc(12px + env(safe-area-inset-bottom)); background: rgba(12,13,16,.94); backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px); border-top: 1px solid var(--linha); }
+.fixo .btn { width: 100%; }
+
+.zap { border: 0; padding: 0; width: 100%; max-width: 440px; margin: auto auto 0; background: var(--sup); color: var(--br); border-top: 3px solid var(--lar); }
+.zap::backdrop { background: rgba(0,0,0,.72); }
+.zap__in { padding: 22px 20px calc(20px + env(safe-area-inset-bottom)); display: grid; gap: 14px; }
+.zap__t { font-family: var(--cond); font-weight: 800; font-size: 28px; text-transform: uppercase; line-height: 1; }
+.zap__chat { background: #efeae2; border-radius: 6px; padding: 18px 14px; }
+.zap__msg { margin-left: auto; max-width: 88%; background: #d9fdd3; color: #111b21; padding: 10px 12px; border-radius: 10px 0 10px 10px; font-size: 15px; line-height: 1.45; box-shadow: 0 1px 1px rgba(0,0,0,.12); }
+.zap .btn { width: 100%; }
+@media (min-width: 760px) {
+  body { padding-bottom: 0; }
+  .fixo { display: none; }
+  .hero__grid { display: grid; grid-template-columns: .95fr 1.05fr; gap: 24px; align-items: center; }
+  .carro { margin-top: 0; }
+  .pacotes { grid-template-columns: repeat(4, 1fr); }
+  .duas { display: grid; grid-template-columns: 1fr 1fr; gap: 56px; align-items: start; }
+  .tipos { max-width: 620px; }
+  .zap { margin: auto; }
+}
+</style>
+</head>
+<body>
+<header class="w nav">
+  <a class="logo" href="#topo">GRAFITE<small>estética automotiva</small></a>
+  <button class="btn" type="button" data-zap="orçamento">Orçamento</button>
+</header>
+
+<main id="topo">
+  <section class="hero">
+    <div class="w hero__grid">
+      <div>
+        <span class="tag">Betim · MG</span>
+        <h1>Brilho de carro novo. <span>Cuidado de quem entende.</span></h1>
+        <p class="lead">Polimento, vitrificação e higienização interna. Peça o orçamento pelo WhatsApp já com o tipo do seu carro.</p>
+        <div class="acoes">
+          <a class="btn" href="#orcamento">Pedir orçamento</a>
+          <a class="btn btn--sec" href="#pacotes">Ver pacotes</a>
+        </div>
+      </div>
+      <svg class="carro" viewBox="0 0 600 260" aria-hidden="true">
+        <defs>
+          <linearGradient id="lat" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3a3f48"/><stop offset=".55" stop-color="#1b1e24"/><stop offset="1" stop-color="#0f1115"/></linearGradient>
+          <linearGradient id="vid" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#4b5563"/><stop offset="1" stop-color="#1c2129"/></linearGradient>
+        </defs>
+        <ellipse cx="300" cy="232" rx="270" ry="14" fill="#000" opacity=".6"/>
+        <path d="M40 190c0-24 10-40 40-46l90-14c30-30 70-56 130-58 70-2 120 20 160 56l60 10c24 4 40 18 40 40v14c0 8-6 14-14 14H54c-8 0-14-6-14-14z" fill="url(#lat)"/>
+        <path d="M190 128c26-26 60-44 110-46 50-2 90 12 122 40z" fill="url(#vid)"/>
+        <path d="M300 84v42" stroke="#0c0d10" stroke-width="6"/>
+        <path d="M60 170h480" stroke="#ff6b1a" stroke-width="3"/>
+        <path d="M120 150c60-8 180-14 300-8" stroke="#fff" stroke-opacity=".5" stroke-width="2" fill="none" stroke-linecap="round"/>
+        <path d="M230 104c20-10 46-14 70-14" stroke="#fff" stroke-opacity=".7" stroke-width="3" fill="none" stroke-linecap="round"/>
+        <circle cx="150" cy="206" r="36" fill="#0c0d10"/><circle cx="150" cy="206" r="24" fill="#2a2e35"/><circle cx="150" cy="206" r="8" fill="#9aa3ad"/>
+        <circle cx="460" cy="206" r="36" fill="#0c0d10"/><circle cx="460" cy="206" r="24" fill="#2a2e35"/><circle cx="460" cy="206" r="8" fill="#9aa3ad"/>
+        <path d="M548 168h14" stroke="#ff6b1a" stroke-width="8" stroke-linecap="round"/>
+        <path d="M44 166h12" stroke="#f4f5f7" stroke-width="8" stroke-linecap="round"/>
+        <path d="M520 60l6 14 14 6-14 6-6 14-6-14-14-6 14-6z" fill="#fff"/>
+      </svg>
+    </div>
+  </section>
+
+  <section class="w sec" id="orcamento" aria-labelledby="tipo-h">
+    <span class="tag">Passo 1</span>
+    <h2 id="tipo-h">Qual é o seu carro?</h2>
+    <p class="sub">O valor muda com o tamanho do carro. Escolha o tipo e peça o orçamento do pacote que quiser.</p>
+    <div class="tipos" role="group" aria-label="Tipo de carro">
+      <button class="tipo" type="button" aria-pressed="true" data-carro="hatch"><svg viewBox="0 0 44 20" aria-hidden="true"><path d="M3 14c0-3 2-5 5-5l6-1 5-5h12l6 6c3 0 5 2 5 5v2H3z"/><circle cx="12" cy="16" r="3.5"/><circle cx="33" cy="16" r="3.5"/></svg>Hatch</button>
+      <button class="tipo" type="button" aria-pressed="false" data-carro="sedã"><svg viewBox="0 0 44 20" aria-hidden="true"><path d="M1 14c0-3 2-4 5-4l8-1 5-5h10l5 5 6 1c2 0 3 1 3 3v2H1z"/><circle cx="10" cy="16" r="3.5"/><circle cx="34" cy="16" r="3.5"/></svg>Sedã</button>
+      <button class="tipo" type="button" aria-pressed="false" data-carro="SUV"><svg viewBox="0 0 44 20" aria-hidden="true"><path d="M2 14V9c0-2 1-3 3-3l6-1 3-4h18l5 5h3c2 0 3 1 3 3v5H2z"/><circle cx="11" cy="16" r="3.8"/><circle cx="33" cy="16" r="3.8"/></svg>SUV</button>
+      <button class="tipo" type="button" aria-pressed="false" data-carro="picape"><svg viewBox="0 0 44 20" aria-hidden="true"><path d="M1 14V9h18V3h10l5 6h8c1 0 2 1 2 2v3H1z"/><circle cx="10" cy="16" r="3.8"/><circle cx="34" cy="16" r="3.8"/></svg>Picape</button>
+    </div>
+  </section>
+
+  <section class="w sec" id="pacotes" aria-labelledby="pac-h" style="padding-top:0">
+    <span class="tag">Passo 2</span>
+    <h2 id="pac-h">Escolha o pacote</h2>
+    <div class="pacotes">
+      <article class="pac"><h3>Lavagem detalhada</h3><p class="preco">R$ 120<small>exemplo</small></p><ul><li>Lavagem técnica com pH neutro</li><li>Rodas, caixas de roda e motor</li><li>Aspiração completa</li></ul><button class="btn btn--sec" type="button" data-zap="lavagem detalhada">Pedir orçamento</button></article>
+      <article class="pac"><h3>Higienização interna</h3><p class="preco">R$ 350<small>exemplo</small></p><ul><li>Bancos, carpete e teto</li><li>Hidratação de couro</li><li>Eliminação de odores</li></ul><button class="btn btn--sec" type="button" data-zap="higienização interna">Pedir orçamento</button></article>
+      <article class="pac pac--top"><h3>Polimento técnico</h3><p class="preco">R$ 600<small>exemplo</small></p><ul><li>Correção de riscos superficiais</li><li>Recupera o brilho da pintura</li><li>Proteção com selante</li></ul><button class="btn" type="button" data-zap="polimento técnico">Pedir orçamento</button></article>
+      <article class="pac"><h3>Vitrificação</h3><p class="preco">R$ 1.200<small>exemplo</small></p><ul><li>Polimento completo antes</li><li>Camada de proteção cerâmica</li><li>Pintura mais fácil de lavar</li></ul><button class="btn btn--sec" type="button" data-zap="vitrificação">Pedir orçamento</button></article>
+    </div>
+  </section>
+
+  <section class="w sec duas" aria-labelledby="ad-h" style="padding-top:0">
+    <div>
+      <span class="tag">A diferença</span>
+      <h2 id="ad-h">Arraste e veja.</h2>
+      <p class="sub">Pintura com riscos de lavagem de um lado. Depois do polimento, do outro.</p>
+      <div class="ad" style="--x:50%">
+        <svg viewBox="0 0 400 300" aria-hidden="true"><rect width="400" height="300" fill="#2b2f36"/><g stroke="#6b717b" stroke-width="1.2" fill="none" opacity=".8"><circle cx="200" cy="150" r="40"/><circle cx="200" cy="150" r="70"/><circle cx="200" cy="150" r="100"/><circle cx="200" cy="150" r="130"/><circle cx="200" cy="150" r="160"/><path d="M40 60l90 40M260 40l80 60M70 230l120-30M240 250l120-40"/></g></svg>
+        <svg class="depois" viewBox="0 0 400 300" aria-hidden="true"><defs><linearGradient id="br" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#3d434d"/><stop offset=".45" stop-color="#111318"/><stop offset=".55" stop-color="#0b0c0f"/><stop offset="1" stop-color="#2a2f37"/></linearGradient></defs><rect width="400" height="300" fill="url(#br)"/><path d="M-20 120L420 40v26L-20 146z" fill="#fff" opacity=".1"/><path d="M-20 170L420 90v8L-20 178z" fill="#fff" opacity=".16"/></svg>
+        <div class="barra"></div>
+        <span class="rot rot--a">Antes</span><span class="rot rot--d">Depois</span>
+        <input type="range" min="0" max="100" value="50" aria-label="Comparar antes e depois">
+      </div>
+    </div>
+    <div>
+      <span class="tag">Como fazemos</span>
+      <h2>Sem pular etapa.</h2>
+      <ol class="proc">
+        <li><h3>Avaliação da pintura</h3><p>Medimos a espessura da pintura antes de qualquer polimento.</p></li>
+        <li><h3>Descontaminação</h3><p>Lavagem técnica e remoção de resíduos presos na pintura.</p></li>
+        <li><h3>Correção</h3><p>Polimento em etapas, do corte ao refino.</p></li>
+        <li><h3>Proteção</h3><p>Selante ou vitrificação, conforme o pacote escolhido.</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="leva" aria-labelledby="leva-h">
+    <div class="w">
+      <h2 id="leva-h">Leva e traz em Betim.</h2>
+      <p>Não tem tempo de trazer o carro? A gente busca e devolve no endereço combinado.</p>
+    </div>
+  </section>
+
+  <section class="w sec" aria-labelledby="faq-h">
+    <h2 id="faq-h">Perguntas</h2>
+    <div class="faq">
+      <details><summary>Quanto tempo o carro fica com vocês?</summary><p>A lavagem detalhada sai no mesmo dia. Polimento e vitrificação levam de 1 a 2 dias.</p></details>
+      <details><summary>Quanto tempo dura a vitrificação?</summary><p>Depende do produto e dos cuidados na lavagem. No orçamento a gente explica cada opção.</p></details>
+      <details><summary>Precisa agendar?</summary><p>Sim. Assim o seu carro entra na hora marcada e sai no prazo combinado.</p></details>
+      <details><summary>Quais formas de pagamento?</summary><p>Pix, débito e crédito.</p></details>
+    </div>
+  </section>
+</main>
+
+<footer class="w rodape">
+  <span>Grafite Estética Automotiva · Centro, Betim</span>
+  <span>Desenvolvido por <a href="https://www.instagram.com/eu_luccasmartins/" target="_blank" rel="noopener">@eu_luccasmartins</a></span>
+</footer>
+<div class="lp">
+  <p>Gostou desta página?</p>
+  <a class="btn" href="../../#oferta" target="_top" data-lp>Quero uma página assim para o meu negócio</a>
+</div>
+
+<div class="fixo"><button class="btn" type="button" data-zap="orçamento">Pedir orçamento no WhatsApp</button></div>
+
+<dialog class="zap" id="zap" aria-labelledby="zap-t">
+  <div class="zap__in">
+    <p class="zap__t" id="zap-t">Mensagem pronta para o WhatsApp</p>
+    <div class="zap__chat"><p class="zap__msg"></p></div>
+    <a class="btn" href="../../#oferta" target="_top" data-lp>Quero uma página assim para o meu negócio</a>
+    <button class="btn btn--sec" type="button" data-fechar>Voltar</button>
+  </div>
+</dialog>
+
+<script>
+(function () {
+  var SLUG = "estetica-automotiva", carro = "hatch";
+  var dlg = document.getElementById("zap"), msg = dlg.querySelector(".zap__msg");
+  document.querySelectorAll(".tipo").forEach(function (b) {
+    b.addEventListener("click", function () {
+      document.querySelectorAll(".tipo").forEach(function (o) { o.setAttribute("aria-pressed", "false"); });
+      b.setAttribute("aria-pressed", "true");
+      carro = b.getAttribute("data-carro");
+    });
+  });
+  document.querySelectorAll("[data-zap]").forEach(function (b) {
+    b.addEventListener("click", function () {
+      var p = b.getAttribute("data-zap");
+      msg.textContent = "Olá! Vi o site da Grafite e quero um orçamento" + (p === "orçamento" ? "" : " de " + p) + " para o meu carro (" + carro + "). Qual a próxima data livre?";
+      if (dlg.showModal) dlg.showModal();
+    });
+  });
+  dlg.addEventListener("click", function (e) { if (e.target === dlg || e.target.hasAttribute("data-fechar")) dlg.close(); });
+  var ad = document.querySelector(".ad"), r = ad.querySelector("input");
+  r.addEventListener("input", function () { ad.style.setProperty("--x", r.value + "%"); });
+  document.querySelectorAll("[data-lp]").forEach(function (a) {
+    a.addEventListener("click", function (e) { if (window.parent !== window) { e.preventDefault(); window.parent.postMessage({ tipo: "lm-cta", previa: SLUG }, "*"); } });
+  });
+})();
+</script>
+</body>
+</html>
