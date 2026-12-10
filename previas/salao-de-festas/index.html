@@ -1,0 +1,247 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Espaço Aurelina · Salão de festas em Contagem</title>
+<meta name="description" content="Salão de festas para casamentos, 15 anos, aniversários e eventos de empresa em Contagem. Consulte a sua data.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#0e1830">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230e1830'/%3E%3Ccircle cx='16' cy='17' r='6' fill='%23d4af6a'/%3E%3Cpath d='M16 4v7' stroke='%23d4af6a' stroke-width='2'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;1,500&family=Jost:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root { --bg: #0e1830; --sup: #16223f; --sup2: #1d2b4f; --ouro: #d4af6a; --ouro2: #f0d49a; --creme: #f6efe2; --muted: #aab3c8; --linha: rgba(246,239,226,.14); --serif: "Playfair Display", Georgia, serif; --sans: "Jost", system-ui, sans-serif; }
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+body { margin: 0; background: var(--bg); color: var(--creme); font: 400 17px/1.6 var(--sans); -webkit-font-smoothing: antialiased; -webkit-tap-highlight-color: transparent; padding-bottom: 90px; }
+h1, h2, h3 { font-family: var(--serif); font-weight: 500; margin: 0; line-height: 1.1; text-wrap: balance; }
+p { margin: 0; } ul, ol { margin: 0; padding: 0; list-style: none; }
+a { color: inherit; } button, input, select { font: inherit; color: inherit; }
+:focus-visible { outline: 2px solid var(--ouro2); outline-offset: 3px; }
+.w { max-width: 1100px; margin: 0 auto; padding-inline: 22px; }
+.btn { display: inline-flex; align-items: center; justify-content: center; gap: 10px; min-height: 54px; padding: 14px 28px; border-radius: 6px; border: 0; background: linear-gradient(180deg, var(--ouro2), var(--ouro)); color: #1a1405; font-weight: 600; font-size: 16px; letter-spacing: .02em; text-decoration: none; cursor: pointer; transition: transform .2s, filter .2s; }
+.btn:active { transform: scale(.97); }
+.btn--linha { background: transparent; color: var(--creme); box-shadow: inset 0 0 0 1px var(--ouro); }
+@media (hover: hover) { .btn:hover { filter: brightness(1.08); } .btn--linha:hover { background: rgba(212,175,106,.12); } }
+
+.nav { display: flex; align-items: center; justify-content: space-between; height: 70px; }
+.logo { font-family: var(--serif); font-style: italic; font-size: 28px; color: var(--ouro2); text-decoration: none; }
+.logo small { display: block; font-family: var(--sans); font-style: normal; font-size: 10px; letter-spacing: .3em; text-transform: uppercase; color: var(--muted); margin-top: -2px; }
+.nav .btn { min-height: 44px; padding: 10px 16px; font-size: 14px; }
+
+.hero { position: relative; text-align: center; padding-block: 8px 64px; overflow: hidden; }
+.luzes { display: block; width: 100%; height: auto; max-width: 760px; margin: 0 auto; }
+.luzes .l { animation: brilha 3s ease-in-out infinite; }
+.luzes .l:nth-child(2n) { animation-delay: 1.5s; }
+@keyframes brilha { 50% { opacity: .55; } }
+@media (prefers-reduced-motion: reduce) { .luzes .l { animation: none; } }
+.hero .onde { font-size: 13px; letter-spacing: .28em; text-transform: uppercase; color: var(--ouro); margin-top: 8px; }
+.hero h1 { font-size: clamp(40px, 7vw, 80px); margin: 14px auto 0; max-width: 860px; }
+.hero h1 i { color: var(--ouro2); }
+.hero .lead { margin: 20px auto 0; max-width: 560px; color: var(--muted); }
+.hero .acoes { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; margin-top: 28px; }
+
+.sec { padding-block: 72px; }
+.sec h2 { font-size: clamp(34px, 5vw, 54px); }
+.sec .sub { margin-top: 12px; color: var(--muted); max-width: 560px; }
+.centro { text-align: center; } .centro .sub { margin-inline: auto; }
+
+.tipos { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-top: 32px; }
+.tipo { display: grid; justify-items: center; gap: 10px; padding: 22px 12px; border-radius: 12px; background: var(--sup); border: 1px solid var(--linha); cursor: pointer; font-weight: 500; transition: border-color .2s, background-color .2s; }
+.tipo svg { width: 44px; height: 44px; fill: none; stroke: var(--ouro); stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; }
+.tipo[aria-pressed="true"] { border-color: var(--ouro); background: var(--sup2); }
+@media (hover: hover) { .tipo:hover { border-color: rgba(212,175,106,.6); } }
+
+.espaco { background: var(--creme); color: #1b2236; }
+.espaco .sub { color: #5a6174; }
+.itens { display: grid; gap: 0; margin-top: 32px; border-top: 1px solid #d9ceb8; }
+.itens li { display: flex; gap: 16px; align-items: center; padding: 18px 0; border-bottom: 1px solid #d9ceb8; font-size: 18px; }
+.itens svg { flex: none; width: 28px; height: 28px; fill: none; stroke: #a5803e; stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; }
+.fotos { display: grid; grid-template-columns: 1.4fr 1fr; grid-template-rows: 1fr 1fr; gap: 10px; margin-top: 32px; height: 320px; }
+.foto { border: 1.5px dashed #c8b48c; border-radius: 10px; display: grid; place-items: center; align-content: center; gap: 6px; color: #8a7650; font-size: 14px; background: #efe5d2; }
+.foto:first-child { grid-row: span 2; }
+.foto svg { width: 30px; height: 30px; fill: none; stroke: currentColor; stroke-width: 1.5; }
+
+.orc { background: radial-gradient(ellipse at 50% 0%, rgba(212,175,106,.18), transparent 60%), var(--bg); }
+.form { margin-top: 32px; padding: 24px 20px; border-radius: 16px; background: var(--sup); border: 1px solid rgba(212,175,106,.35); display: grid; gap: 16px; max-width: 620px; margin-inline: auto; text-align: left; }
+.campo { display: grid; gap: 6px; }
+.campo label { font-size: 14px; color: var(--muted); font-weight: 500; }
+.campo input, .campo select { min-height: 52px; padding: 12px 14px; border-radius: 8px; border: 1px solid var(--linha); background: var(--bg); font-size: 16px; color-scheme: dark; }
+.campo input:focus, .campo select:focus { outline: none; border-color: var(--ouro); }
+.form .btn { width: 100%; margin-top: 4px; }
+.form .obs { font-size: 13px; color: var(--muted); text-align: center; }
+
+.faq { max-width: 760px; margin: 28px auto 0; border-top: 1px solid var(--linha); text-align: left; }
+.faq details { border-bottom: 1px solid var(--linha); }
+.faq summary { list-style: none; cursor: pointer; min-height: 62px; padding: 18px 34px 18px 0; position: relative; font-weight: 500; font-size: 18px; }
+.faq summary::-webkit-details-marker { display: none; }
+.faq summary::after { content: "+"; position: absolute; right: 4px; top: 14px; font-size: 24px; color: var(--ouro); }
+.faq details[open] summary::after { content: "–"; }
+.faq p { padding-bottom: 20px; color: var(--muted); }
+
+.rodape { padding-block: 40px 28px; text-align: center; border-top: 1px solid var(--linha); color: var(--muted); font-size: 14px; }
+.rodape p + p { margin-top: 8px; }
+.rodape a { text-decoration: underline; text-underline-offset: 3px; }
+.lp { background: var(--creme); color: #1b2236; text-align: center; padding: 30px 22px 38px; }
+.lp p { font-family: var(--serif); font-style: italic; font-size: 22px; margin-bottom: 14px; }
+
+.fixo { position: fixed; left: 0; right: 0; bottom: 0; z-index: 20; padding: 12px 16px calc(12px + env(safe-area-inset-bottom)); background: rgba(14,24,48,.94); backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px); border-top: 1px solid var(--linha); }
+.fixo .btn { width: 100%; }
+
+.zap { border: 0; padding: 0; width: 100%; max-width: 440px; margin: auto auto 0; border-radius: 18px 18px 0 0; background: var(--sup); color: var(--creme); }
+.zap::backdrop { background: rgba(5,9,20,.7); }
+.zap__in { padding: 24px 20px calc(20px + env(safe-area-inset-bottom)); display: grid; gap: 14px; }
+.zap__t { font-family: var(--serif); font-size: 24px; }
+.zap__chat { background: #efeae2; border-radius: 12px; padding: 18px 14px; }
+.zap__msg { margin-left: auto; max-width: 88%; background: #d9fdd3; color: #111b21; padding: 10px 12px; border-radius: 10px 0 10px 10px; font-size: 15px; line-height: 1.45; box-shadow: 0 1px 1px rgba(0,0,0,.12); }
+.zap .btn { width: 100%; }
+@media (min-width: 760px) {
+  body { padding-bottom: 0; }
+  .fixo { display: none; }
+  .tipos { grid-template-columns: repeat(4, 1fr); }
+  .espaco__grid { display: grid; grid-template-columns: 1fr 1fr; gap: 56px; align-items: start; }
+  .fotos { margin-top: 0; height: 440px; }
+  .form { grid-template-columns: 1fr 1fr; padding: 32px; }
+  .form .largo { grid-column: 1 / -1; }
+  .zap { margin: auto; border-radius: 18px; }
+}
+</style>
+</head>
+<body>
+<header class="w nav">
+  <a class="logo" href="#topo">Aurelina<small>espaço de festas</small></a>
+  <a class="btn" href="#orcamento">Consultar data</a>
+</header>
+
+<main id="topo">
+  <section class="hero">
+    <svg class="luzes" viewBox="0 0 760 120" aria-hidden="true">
+      <path d="M0 20 Q190 110 380 40 T760 30" stroke="#5b6687" stroke-width="1.5" fill="none"/>
+      <g fill="#f0d49a">
+        <circle class="l" cx="40" cy="38" r="6"/><circle class="l" cx="100" cy="60" r="6"/><circle class="l" cx="160" cy="74" r="6"/><circle class="l" cx="220" cy="78" r="6"/><circle class="l" cx="280" cy="70" r="6"/><circle class="l" cx="340" cy="52" r="6"/><circle class="l" cx="400" cy="36" r="6"/><circle class="l" cx="460" cy="26" r="6"/><circle class="l" cx="520" cy="24" r="6"/><circle class="l" cx="580" cy="28" r="6"/><circle class="l" cx="640" cy="34" r="6"/><circle class="l" cx="700" cy="34" r="6"/>
+      </g>
+      <g fill="#f0d49a" opacity=".22">
+        <circle cx="100" cy="60" r="16"/><circle cx="220" cy="78" r="16"/><circle cx="340" cy="52" r="16"/><circle cx="460" cy="26" r="16"/><circle cx="580" cy="28" r="16"/><circle cx="700" cy="34" r="16"/>
+      </g>
+    </svg>
+    <div class="w">
+      <p class="onde">Eldorado · Contagem</p>
+      <h1>A sua festa num salão que já vem <i>pronto para receber.</i></h1>
+      <p class="lead">Casamentos, 15 anos, aniversários e eventos de empresa. Salão climatizado, cozinha de apoio e estacionamento no mesmo lugar.</p>
+      <div class="acoes">
+        <a class="btn" href="#orcamento">Consultar minha data</a>
+        <a class="btn btn--linha" href="#espaco">Conhecer o espaço</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec w centro" aria-labelledby="tipos-h">
+    <h2 id="tipos-h">Que festa você vai fazer?</h2>
+    <p class="sub">Toque em uma opção e ela já entra no seu pedido de orçamento.</p>
+    <div class="tipos" role="group" aria-label="Tipo de festa">
+      <button class="tipo" type="button" aria-pressed="false" data-tipo="Casamento"><svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="18" cy="28" r="11"/><circle cx="30" cy="28" r="11"/><path d="M24 6l4 5-4 4-4-4z"/></svg>Casamento</button>
+      <button class="tipo" type="button" aria-pressed="false" data-tipo="15 anos"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M12 20l6-10 6 7 6-7 6 10z"/><path d="M12 20h24v4H12zM16 24v16h16V24"/></svg>15 anos</button>
+      <button class="tipo" type="button" aria-pressed="false" data-tipo="Aniversário"><svg viewBox="0 0 48 48" aria-hidden="true"><ellipse cx="24" cy="18" rx="10" ry="12"/><path d="M24 30l-2 3h4zM24 33c0 5 4 6 0 11"/></svg>Aniversário</button>
+      <button class="tipo" type="button" aria-pressed="false" data-tipo="Evento de empresa"><svg viewBox="0 0 48 48" aria-hidden="true"><rect x="8" y="16" width="32" height="22" rx="3"/><path d="M18 16v-4h12v4M8 26h32"/></svg>Empresa</button>
+    </div>
+  </section>
+
+  <section class="sec espaco" id="espaco" aria-labelledby="espaco-h">
+    <div class="w espaco__grid">
+      <div>
+        <h2 id="espaco-h">O espaço</h2>
+        <p class="sub">Tudo o que a sua festa precisa, sem correr atrás de cada fornecedor.</p>
+        <ul class="itens">
+          <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v18M5 7l14 10M19 7L5 17"/></svg>Salão climatizado para até 180 convidados</li>
+          <li><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M12 2v4M12 18v4M2 12h4M18 12h4"/></svg>Pista de dança com iluminação</li>
+          <li><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="2"/><path d="M4 10h16M10 4v16"/></svg>Cozinha de apoio para o buffet</li>
+          <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 17h14l-2-6H7zM7 11l1.5-4h7L17 11M8 17v2M16 17v2"/></svg>Estacionamento no local</li>
+          <li><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="6" r="2"/><path d="M8 21l2-7-2-4h8l-2 4 2 7"/></svg>Acesso sem escadas</li>
+        </ul>
+      </div>
+      <div class="fotos" aria-label="Espaço para as fotos do salão">
+        <div class="foto"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="9" cy="10" r="2"/><path d="M21 16l-5-5-8 8"/></svg>Sua foto aqui</div>
+        <div class="foto"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="9" cy="10" r="2"/><path d="M21 16l-5-5-8 8"/></svg>Sua foto aqui</div>
+        <div class="foto"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="9" cy="10" r="2"/><path d="M21 16l-5-5-8 8"/></svg>Sua foto aqui</div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec orc centro" id="orcamento" aria-labelledby="orc-h">
+    <div class="w">
+      <h2 id="orc-h">Peça o seu orçamento.</h2>
+      <p class="sub">Sábados costumam fechar com meses de antecedência. Consulte a sua data antes de decidir.</p>
+      <form class="form" id="form-orc" novalidate>
+        <div class="campo"><label for="f-tipo">Tipo de festa</label>
+          <select id="f-tipo"><option value="">Escolha</option><option>Casamento</option><option>15 anos</option><option>Aniversário</option><option>Evento de empresa</option><option>Outro</option></select></div>
+        <div class="campo"><label for="f-data">Data desejada</label><input id="f-data" type="date"></div>
+        <div class="campo"><label for="f-conv">Número de convidados</label>
+          <select id="f-conv"><option value="">Escolha</option><option>Até 50</option><option>De 51 a 100</option><option>De 101 a 150</option><option>Mais de 150</option></select></div>
+        <div class="campo"><label for="f-nome">Seu nome</label><input id="f-nome" type="text" autocomplete="given-name" placeholder="Como podemos te chamar?"></div>
+        <button class="btn largo" type="submit">Pedir orçamento pelo WhatsApp</button>
+        <p class="obs largo">Você recebe o orçamento e as datas livres na conversa.</p>
+      </form>
+    </div>
+  </section>
+
+  <section class="sec w centro" aria-labelledby="faq-h">
+    <h2 id="faq-h">Perguntas frequentes</h2>
+    <div class="faq">
+      <details><summary>Posso levar o meu buffet e a minha decoração?</summary><p>Pode. O salão é entregue com mesas e cadeiras, e você escolhe os fornecedores que quiser.</p></details>
+      <details><summary>Como faço para reservar a data?</summary><p>Depois do orçamento, a data fica garantida com o contrato assinado e o sinal.</p></details>
+      <details><summary>Tem horário limite para a festa?</summary><p>As festas podem ir até as 2h. Horas extras são combinadas no contrato.</p></details>
+      <details><summary>Posso visitar o salão antes?</summary><p>Pode e deve. As visitas são agendadas pelo WhatsApp, de segunda a sábado.</p></details>
+    </div>
+  </section>
+</main>
+
+<footer class="rodape w">
+  <p>Espaço Aurelina · Eldorado, Contagem</p>
+  <p>Desenvolvido por <a href="https://www.instagram.com/eu_luccasmartins/" target="_blank" rel="noopener">@eu_luccasmartins</a></p>
+</footer>
+<div class="lp">
+  <p>Gostou desta página?</p>
+  <a class="btn" href="../../#oferta" target="_top" data-lp>Quero uma página assim para o meu negócio</a>
+</div>
+
+<div class="fixo"><a class="btn" href="#orcamento">Consultar minha data</a></div>
+
+<dialog class="zap" id="zap" aria-labelledby="zap-t">
+  <div class="zap__in">
+    <p class="zap__t" id="zap-t">Mensagem pronta para o WhatsApp</p>
+    <div class="zap__chat"><p class="zap__msg"></p></div>
+    <a class="btn" href="../../#oferta" target="_top" data-lp>Quero uma página assim para o meu negócio</a>
+    <button class="btn btn--linha" type="button" data-fechar>Voltar</button>
+  </div>
+</dialog>
+
+<script>
+(function () {
+  var SLUG = "salao-de-festas";
+  var dlg = document.getElementById("zap"), msg = dlg.querySelector(".zap__msg");
+  var sel = document.getElementById("f-tipo");
+  document.querySelectorAll(".tipo").forEach(function (b) {
+    b.addEventListener("click", function () {
+      document.querySelectorAll(".tipo").forEach(function (o) { o.setAttribute("aria-pressed", "false"); });
+      b.setAttribute("aria-pressed", "true");
+      sel.value = b.getAttribute("data-tipo");
+    });
+  });
+  document.getElementById("form-orc").addEventListener("submit", function (e) {
+    e.preventDefault();
+    var tipo = sel.value, data = document.getElementById("f-data").value, conv = document.getElementById("f-conv").value, nome = document.getElementById("f-nome").value.trim();
+    var dataBr = data ? data.split("-").reverse().join("/") : "";
+    var t = "Olá! " + (nome ? "Meu nome é " + nome + ". " : "") + "Quero um orçamento" + (tipo ? " para " + tipo.toLowerCase() : " para uma festa") + (dataBr ? " no dia " + dataBr : "") + (conv ? ", " + conv.toLowerCase() + " convidados" : "") + ". A data está livre?";
+    msg.textContent = t;
+    if (dlg.showModal) dlg.showModal();
+  });
+  dlg.addEventListener("click", function (e) { if (e.target === dlg || e.target.hasAttribute("data-fechar")) dlg.close(); });
+  document.querySelectorAll("[data-lp]").forEach(function (a) {
+    a.addEventListener("click", function (e) { if (window.parent !== window) { e.preventDefault(); window.parent.postMessage({ tipo: "lm-cta", previa: SLUG }, "*"); } });
+  });
+})();
+</script>
+</body>
+</html>
