@@ -6,7 +6,7 @@
   var PIXEL_ID = "952382878921996";                              // Pixel da Meta (o mesmo da LP v3)
   var WHATS = "553192386271";                                    // WhatsApp (31) 9238-6271
   var FORM = "https://form.lucasmartinsmkt.com.br/f/sites";      // formulário de 8 perguntas (abre o WhatsApp da Iza no final)
-  var MSG = "Oi, Lucas! Vi sua página e quero um site para o meu negócio.";
+  var MSG = "Oi, Lucas! Vi seu site e quero um para o meu negócio.";
 
   var local = /^(localhost|127\.0\.0\.1|\[::1\]|)$/.test(location.hostname) || location.protocol === "file:";
   var pixelOk = /^\d{10,20}$/.test(PIXEL_ID) && !local;
@@ -93,7 +93,7 @@
     tela.innerHTML = "";
     var f = document.createElement("iframe");
     f.src = "previas/" + slug + "/";
-    f.title = "Página de " + nome;
+    f.title = "Site de " + nome;
     tela.appendChild(f);
     nomeEl.textContent = nome;
     ctaPrevia._previa = slug;
@@ -104,7 +104,7 @@
   function abrirSite(src, nome, origemEl) {
     tela.innerHTML = "";
     var img = document.createElement("img");
-    img.className = "longa"; img.src = src; img.alt = "Página feita para " + nome + ", vista no celular.";
+    img.className = "longa"; img.src = src; img.alt = "Site feito para " + nome + ", vista no celular.";
     tela.appendChild(img);
     tela.scrollTop = 0;
     nomeEl.textContent = nome;
@@ -122,7 +122,7 @@
   var m = location.hash.match(/^#previa-([a-z-]+)$/);
   if (m) { var b0 = document.querySelector('[data-previa="' + m[1] + '"]'); if (b0) abrirPrevia(m[1], b0.getAttribute("data-nome"), b0); }
 
-  /* o botão "Quero uma página assim" de dentro da prévia chama o CTA principal daqui */
+  /* o botão "Quero um site assim" de dentro da prévia chama o CTA principal daqui */
   window.addEventListener("message", function (e) {
     if (e.origin !== location.origin && !(local && e.origin === "null")) return;
     var d = e.data || {};
